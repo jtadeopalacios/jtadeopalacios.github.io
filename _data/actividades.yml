@@ -27,6 +27,16 @@
   instagram: ""
   enlace: ""
 
+- fecha: "2026-09-25"
+  titulo: "Taller-conferencia en la FILIJ Perú"
+  lugar: "Feria Internacional de Literatura Infantil y Juvenil (FILIJ Perú). Lima"
+  descripcion: "«El anime que nos une: cuatro generaciones de peruanos frente a las pantallas». Taller-conferencia para docentes, gestores culturales, mediadores de lectura y lectores de manga, sobre las producciones audiovisuales japonesas que han acompañado a varias generaciones desde la década de 1960."
+  linkedin: ""
+  instagram: "https://www.instagram.com/p/DhCRvLokRx4/"
+  enlace: ""
+  fotos:
+    - "/galeria/filij-2026.jpg"
+
 - fecha: "2026-09-16"
   fecha_fin: "2026-09-18"
   titulo: "XXXI Coloquio de Estudiantes de Posgrado de Literatura Hispanoamericana"
@@ -37,6 +47,26 @@
   enlace: ""
   fotos:
     - "/galeria/coloquio-xxxi-2026.jpg"
+
+- fecha: "2026-09-09"
+  titulo: "Conversatorio y proyección del documental «Las huellas del Mercurio»"
+  lugar: "Doctorado en Literatura Hispanoamericana, PUCP. Lima"
+  descripcion: "Conversatorio-proyección dedicado al documental <em>Las huellas del Mercurio</em>, producido por la ONG Grufides. Miembro del comité organizador."
+  linkedin: ""
+  instagram: "https://www.instagram.com/p/DdryeWHlrMF/"
+  enlace: ""
+  fotos:
+    - "/galeria/huellas-mercurio-2026.jpg"
+
+- fecha: "2026-05-07"
+  titulo: "Conferencia-taller en Remanentes Literarios"
+  lugar: "Remanentes Literarios, agrupación estudiantil de la PUCP. Lima"
+  descripcion: "«Literaturas no miméticas contemporáneas en la novela gráfica japonesa»: acercamiento a la <em>weird fiction</em>, la ciencia ficción y el <em>fantasy</em> nipón en el manga de los últimos cincuenta años."
+  linkedin: ""
+  instagram: "https://www.instagram.com/p/Dg_bEokEQVg/"
+  enlace: ""
+  fotos:
+    - "/galeria/remanentes-literarios-2026.jpg"
 
 - fecha: "2026-04-19"
   fecha_fin: "2026-04-28"
@@ -88,10 +118,11 @@
   lugar: "Posgrado en Literatura Hispanoamericana, PUCP. Lima"
   descripcion: "«Otras formas de co-existir: ecocrítica y otros horizontes de la literatura hispánica». Ponencia: «Dengue, capitalismo patológico y necropolítica ecocida: una lectura distópica y mutante de <em>La infancia del mundo</em> (2023) de Michel Nieva»."
   linkedin: ""
-  instagram: "https://www.instagram.com/sonambulario/p/DKbfz5axVQF/"
+  instagram: "https://www.instagram.com/p/DMGeuOnxvZJ/"
   enlace: ""
   fotos:
-    - "/galeria/coloquio-xxx-2025.jpg"
+    - "/galeria/coloquio-xxx-2025-1.jpg"
+    - "/galeria/coloquio-xxx-2025-2.jpg"
 
 - fecha: "2025-05-12"
   titulo: "Conferencia invitada en la Universidad Nacional de Piura"
