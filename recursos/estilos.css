@@ -639,3 +639,10 @@ html:not(.js) .blog-filtros { display: none; }
 .prosa .fig:has(img + img) figcaption { grid-column: 1 / -1; }
 .prosa .fig.fig-par img { max-width: 100%; }
 .prosa .fig figcaption { margin-top: .6em; font-size: 15px; line-height: 1.45; color: var(--tinta-2); }
+
+/* Introito: resumen del artículo */
+.prosa .introito { margin: 1.6em 0 2.2em; padding: 1.1em 0 .4em; border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); font-size: 18px; line-height: 1.62; }
+.prosa .introito p { max-width: none; }
+.prosa .abstract-en { margin: -1.2em 0 2em; font-size: 16.5px; line-height: 1.55; color: var(--tinta-2); }
+.prosa .abstract-en summary { cursor: pointer; font-weight: 600; padding: .5em 0; }
+.prosa .abstract-en p { max-width: none; }
