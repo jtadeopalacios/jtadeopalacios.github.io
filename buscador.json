@@ -1,0 +1,14 @@
+---
+layout: null
+---
+{% comment %} Índice del buscador. Se arma solo: no hace falta tocarlo. t: tipo, n: nombre, d: detalle, u: dirección, k: temas {% endcomment %}[
+{% for p in site.pages %}{% if p.seccion and p.seccion != "404" and p.seccion != "inicio" and p.padre == nil %}{"t":"Secciones","n":{{ p.title | jsonify }},"d":{{ p.intro | default: p.description | strip_html | jsonify }},"u":{{ p.url | jsonify }},"k":""},
+{% endif %}{% endfor %}{% for o in site.data.obras %}{% assign i = o.url | slice: 0, 1 %}{% assign x = o.enlaces | map: "texto" | join: " " %}{"t":"Obra","n":{{ o.titulo | strip_html | jsonify }},"d":{{ o.tipo | append: ", " | append: o.anio | append: ". " | append: o.detalle | strip_html | jsonify }},"u":{% if i == "/" %}{{ o.url | jsonify }}{% else %}"/obra/#obra-{{ forloop.index }}"{% endif %},"k":{{ o.temas | join: " " | append: " " | append: o.editorial | jsonify }}},
+{% endfor %}{% assign tipos = "capitulo,articulo,resena,tesis" | split: "," %}{% for t in tipos %}{% assign l = site.data.ensayos | where: "tipo", t %}{% for e in l %}{"t":"Ensayos","n":{{ e.titulo | strip_html | jsonify }},"d":{{ e.publicacion | append: ", " | append: e.anio | jsonify }},"u":"/ensayos/#{{ t }}-{{ forloop.index }}","k":{{ e.temas | join: " " | append: " " | append: e.resto | strip_html | jsonify }}},
+{% endfor %}{% endfor %}{% for p in site.posts %}{"t":"Blog","n":{{ p.title | strip_html | jsonify }},"d":{{ p.resumen | default: p.excerpt | strip_html | strip_newlines | truncate: 160 | jsonify }},"u":{{ p.url | jsonify }},"k":{{ p.etiquetas | join: " " | append: " " | append: p.categoria | jsonify }}},
+{% endfor %}{% for p in site.data.ponencias %}{"t":"Ponencias","n":{{ p.titulo | strip_html | jsonify }},"d":{{ p.lugar | strip_html | append: " " | append: p.anio | jsonify }},"u":"/ponencias/#ponencia-{{ forloop.index }}","k":{{ p.temas | join: " " | jsonify }}},
+{% endfor %}{% for c in site.data.docencia %}{"t":"Docencia","n":{{ c.curso | strip_html | jsonify }},"d":{{ c.lugar | strip_html | append: " " | append: c.periodo | jsonify }},"u":"/docencia/#curso-{{ forloop.index }}","k":""},
+{% endfor %}{% for p in site.data.premios %}{"t":"Premios","n":{{ p.titulo | strip_html | jsonify }},"d":{{ p.detalle | strip_html | append: " " | append: p.anio | jsonify }},"u":"/premios/#premio-{{ forloop.index }}","k":""},
+{% endfor %}{% for p in site.data.podcasts %}{"t":"Podcasts","n":{{ p.titulo | strip_html | jsonify }},"d":{{ p.detalle | strip_html | jsonify }},"u":"/podcasts/#podcast-{{ forloop.index }}","k":""},
+{% endfor %}{% for a in site.data.actividades %}{"t":"Actividades","n":{{ a.titulo | strip_html | jsonify }},"d":{{ a.lugar | append: ". " | append: a.descripcion | strip_html | jsonify }},"u":"/actividades/#evento-{{ a.fecha }}","k":""}{% unless forloop.last %},{% endunless %}
+{% endfor %}]
