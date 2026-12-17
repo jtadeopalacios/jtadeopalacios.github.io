@@ -13,11 +13,13 @@ intro: "Libro de cuentos, relatos en antologías, guion de manga, ediciones crí
 <div class="hoja">
   <div class="filtros" role="group" aria-label="Mostrar" data-filtros="obras">
     <button class="ficha" type="button" data-filtro="" aria-pressed="true">Todo <span>{{ site.data.obras.size }}</span></button>
-{% assign grupos = "cuentos|Cuentos y antologías|o-libros,manga|Manga|o-manga,ediciones|Ediciones críticas|o-ediciones,traducciones|Traducciones|o-traducidos" | split: "," %}{% for g in grupos %}{% assign p = g | split: "|" %}{% assign n = site.data.obras | where: "grupo", p[0] %}{% if n.size > 0 %}    <button class="ficha" type="button" data-filtro="{{ p[0] }}" data-ancla="{{ p[2] }}" aria-pressed="false">{{ p[1] }} <span>{{ n.size }}</span></button>
+{% assign grupos = "cuentos|Cuentos y antologías|o-libros,manga|Manga|o-manga,ediciones|Ediciones críticas|o-ediciones,traducciones|Traducciones|o-traducidos,audiolibro|Audiolibro|o-audiolibro" | split: "," %}{% for g in grupos %}{% assign p = g | split: "|" %}{% assign n = site.data.obras | where: "grupo", p[0] %}{% if n.size > 0 %}    <button class="ficha" type="button" data-filtro="{{ p[0] }}" data-ancla="{{ p[2] }}" aria-pressed="false">{{ p[1] }} <span>{{ n.size }}</span></button>
 {% endif %}{% endfor %}  </div>
   <ul class="obras" id="obras">
 {% for o in site.data.obras %}{% assign ini = o.url | slice: 0, 1 %}    <li class="obra" id="obra-{{ forloop.index }}" data-grupo="{{ o.grupo }}">
-      <a class="obra-portada" href="{{ o.url | escape }}"{% if ini != "/" %} target="_blank" rel="noopener"{% endif %}>{% include portada.html obra=o alt=o.alt %}</a>
+{% if o.video %}      <div class="obra-portada obra-video">{% include video.html codigo=o.video titulo=o.titulo %}</div>
+{% else %}      <a class="obra-portada" href="{{ o.url | escape }}"{% if ini != "/" %} target="_blank" rel="noopener"{% endif %}>{% include portada.html obra=o alt=o.alt %}</a>
+{% endif %}
       <div class="obra-datos">
         <span class="obra-tipo">{{ o.tipo }}, {{ o.anio }}</span>
         <h2{% if o.relato %} class="relato"{% endif %}>{{ o.titulo }}</h2>
@@ -28,12 +30,6 @@ intro: "Libro de cuentos, relatos en antologías, guion de manga, ediciones crí
     </li>
 {% endfor %}  </ul>
 </div>
-<section class="hoja audiolibro" id="audiolibro">
-  <div class="trailer">
-    <div><span class="obra-tipo">Audiolibro, 2023</span><h2>«Un par de cuencas vacías»</h2><p>Proyecto Audiorrelatos, episodio 1. Lectura en mi voz del cuento incluido en <em>Mañana nunca llega</em> (Pesopluma, 2021). Duración: 18 minutos.</p><ul class="enlaces"><li><a href="https://www.youtube.com/watch?v=ul_58WXLDgw" target="_blank" rel="noopener">Ver en YouTube</a></li><li><a href="https://open.spotify.com/episode/3EnzqBH3a7KVsYU6kE84xs" target="_blank" rel="noopener">Escuchar en Spotify</a></li></ul></div>
-    {% include video.html codigo="ul_58WXLDgw" titulo="el audiolibro «Un par de cuencas vacías»" %}
-  </div>
-</section>
 <section class="franja vino">
   <div class="hoja trailer">
     <div><h2>Tráiler de <em>Mañana nunca llega</em></h2><p>Libro de cuentos. Pesopluma, 2021.</p><a class="boton claro" href="/obra/manana-nunca-llega/">Lo que dicen del libro</a></div>
