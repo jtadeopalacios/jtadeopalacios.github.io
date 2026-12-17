@@ -46,7 +46,7 @@
   numero: "Dykinson · 2025"
   enlace: "https://www.dykinson.com/libros/textos-olvidados-archivos-perifericos-y-archivos-inusuales-9791370064792/"
   enlaces:
-    - texto: "Leer"
+    - texto: "Descargar"
       url: "https://www.academia.edu/144011586/El_influjo_salingeriano_en_Guillermo_Ni%C3%B1o_de_Guzm%C3%A1n_y_Pilar_Dughi_suicidio_g%C3%A9nero_y_violencia"
     - texto: "Dykinson"
       url: "https://www.dykinson.com/libros/textos-olvidados-archivos-perifericos-y-archivos-inusuales-9791370064792/"
@@ -68,7 +68,7 @@
   numero: "Pesopluma · 2025"
   enlace: "https://pesopluma.net/tienda/la-destruccion-del-reino/"
   enlaces:
-    - texto: "Leer"
+    - texto: "Descargar"
       url: "https://www.academia.edu/143698170/La_destrucci%C3%B3n_del_reino_memorias_y_canto_espectral_desde_las_ruinas_de_una_era_Ep%C3%ADlogo_de_La_destrucci%C3%B3n_del_reino_"
   temas:
     - "Miguel Gutiérrez"
@@ -86,7 +86,7 @@
   numero: "Pesopluma · 2024"
   enlace: "https://pesopluma.net/tienda/la-premeditacion-y-el-azar/"
   enlaces:
-    - texto: "Leer"
+    - texto: "Descargar"
       url: "https://www.academia.edu/127406936/Pilar_Dughi_Treinta_y_cinco_a%C3%B1os_de_una_vehemente_po%C3%A9tica_de_lo_inesperado_Pr%C3%B3logo_de_La_premeditaci%C3%B3n_y_el_azar_"
   temas:
     - "Pilar Dughi"
@@ -193,7 +193,7 @@
   numero: "2020"
   enlace: "https://redlitperu.wordpress.com/2020/09/02/el-buho-que-acariciaba-la-penumbra-apuntes-sobre-ave-de-la-noche-de-pilar-dughi/"
   enlaces:
-    - texto: "Leer"
+    - texto: "Redlit Perú"
       url: "https://redlitperu.wordpress.com/2020/09/02/el-buho-que-acariciaba-la-penumbra-apuntes-sobre-ave-de-la-noche-de-pilar-dughi/"
   temas:
     - "Pilar Dughi"
@@ -227,7 +227,7 @@
   numero: "Núm. 16 · 2025"
   enlace: "https://www.academia.edu/176675420/Rese%C3%B1a_de_El_mundo_sin_X%C3%B3chitl"
   enlaces:
-    - texto: "Leer"
+    - texto: "Descargar"
       url: "https://www.academia.edu/176675420/Rese%C3%B1a_de_El_mundo_sin_X%C3%B3chitl"
     - texto: "Círculo de Lectores"
       url: "https://circulodelectores.pe/revista-literaria/miguel-gutierrez/"
@@ -246,7 +246,7 @@
   numero: "Núm. 11 · 2022"
   enlace: "https://www.academia.edu/127406757/En_el_jard%C3%ADn_de_lirios_entre_la_confidencia_y_la_diversificaci%C3%B3n_del_ensayo_peruano"
   enlaces:
-    - texto: "Leer"
+    - texto: "Descargar"
       url: "https://www.academia.edu/127406757/En_el_jard%C3%ADn_de_lirios_entre_la_confidencia_y_la_diversificaci%C3%B3n_del_ensayo_peruano"
 
 - tipo: "tesis"
