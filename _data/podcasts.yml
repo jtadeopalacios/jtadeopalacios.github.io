@@ -1,6 +1,13 @@
 # PODCASTS Y AUDIORRELATOS (página /podcasts/)
 # Copia un bloque completo, pégalo arriba de todos y cambia los datos.
+#   youtube: código del video (lo que sigue a v= o a youtu.be/); inicio: segundo donde arranca. En lugar de spotify.
 #   spotify: lo que sigue a open.spotify.com/ en el enlace, por ejemplo "show/..." o "episode/..."
+
+- tipo: "Conversatorio en video. Revista Cynicus y Remanentes Literarios, PUCP"
+  titulo: "«Por qué los fandoms <em>sí</em> construyen literatura»"
+  detalle: "Conversatorio con el antropólogo Alexander Huerta-Mercado, docente de la PUCP, sobre los fandoms y la producción literaria."
+  youtube: "KfmHuVVboc4"
+  inicio: 45
 
 - tipo: "Podcast. Posgrado en Literatura Hispanoamericana PUCP"
   titulo: "<em>Tramas abiertas</em>"
