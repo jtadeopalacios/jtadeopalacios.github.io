@@ -17,9 +17,10 @@ intro: "Proyectos sonoros y audiovisuales en los que he participado."
         <span class="obra-tipo">{{ p.tipo }}</span>
         <h2>{{ p.titulo }}</h2>
         <p>{{ p.detalle }}</p>
-        <ul class="enlaces"><li><a href="https://open.spotify.com/{{ p.spotify }}" target="_blank" rel="noopener">Escuchar en Spotify</a></li></ul>
+        <ul class="enlaces">{% if p.youtube %}<li><a href="https://www.youtube.com/watch?v={{ p.youtube }}{% if p.inicio %}&amp;t={{ p.inicio }}s{% endif %}" target="_blank" rel="noopener">Ver en YouTube</a></li>{% else %}<li><a href="https://open.spotify.com/{{ p.spotify }}" target="_blank" rel="noopener">Escuchar en Spotify</a></li>{% endif %}</ul>
       </div>
-      <iframe title="{{ p.titulo | strip_html | escape }} en Spotify" src="https://open.spotify.com/embed/{{ p.spotify }}?utm_source=generator&amp;theme=0" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      {% if p.youtube %}<iframe class="video" title="{{ p.titulo | strip_html | escape }} en YouTube" src="https://www.youtube.com/embed/{{ p.youtube }}?rel=0{% if p.inicio %}&amp;start={{ p.inicio }}{% endif %}" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+      {% else %}<iframe title="{{ p.titulo | strip_html | escape }} en Spotify" src="https://open.spotify.com/embed/{{ p.spotify }}?utm_source=generator&amp;theme=0" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>{% endif %}
     </li>
 {% endfor %}  </ul>
 </div>
