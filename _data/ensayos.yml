@@ -11,8 +11,8 @@
 #   publicacion y numero: texto que aparece en lugar de la portada cuando la imagen no carga
 #   enlace:      dirección que se abre al pulsar la portada
 #   entrada:     nombre (slug) de la entrada del blog con el texto completo; añade el botón «Leer en el blog» (opcional)
-#   pdf:         ruta del archivo original (PDF) subido a la carpeta archivos; añade el botón «Descargar original» (opcional)
-#   enlaces:     botones que acompañan la referencia
+#   pdf:         ruta del archivo original (PDF) subido a la carpeta archivos; añade el botón «Descargar PDF» (opcional)
+#   sitio_nombre y sitio: dónde está alojado el texto («Ir a …») y su dirección; el botón «Copiar enlace» copia esa dirección
 #   temas:       autores o temas tratados; alimentan el buscador del sitio
 
 - tipo: "articulo"
@@ -27,9 +27,8 @@
   publicacion: "Espinela"
   numero: "Núm. 14 · 2026"
   enlace: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/35647"
-  enlaces:
-    - texto: "Revistas PUCP"
-      url: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/35647"
+  sitio_nombre: "Revista Espinela"
+  sitio: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/35647"
   temas:
     - "Clorinda Matto de Turner"
 
@@ -45,11 +44,8 @@
   publicacion: "Textos olvidados"
   numero: "Dykinson · 2025"
   enlace: "https://www.dykinson.com/libros/textos-olvidados-archivos-perifericos-y-archivos-inusuales-9791370064792/"
-  enlaces:
-    - texto: "Descargar"
-      url: "https://www.academia.edu/144011586/El_influjo_salingeriano_en_Guillermo_Ni%C3%B1o_de_Guzm%C3%A1n_y_Pilar_Dughi_suicidio_g%C3%A9nero_y_violencia"
-    - texto: "Dykinson"
-      url: "https://www.dykinson.com/libros/textos-olvidados-archivos-perifericos-y-archivos-inusuales-9791370064792/"
+  sitio_nombre: "Dykinson"
+  sitio: "https://www.dykinson.com/libros/textos-olvidados-archivos-perifericos-y-archivos-inusuales-9791370064792/"
   temas:
     - "Guillermo Niño de Guzmán"
     - "Pilar Dughi"
@@ -67,9 +63,8 @@
   publicacion: "La destrucción del reino"
   numero: "Pesopluma · 2025"
   enlace: "https://pesopluma.net/tienda/la-destruccion-del-reino/"
-  enlaces:
-    - texto: "Descargar"
-      url: "https://www.academia.edu/143698170/La_destrucci%C3%B3n_del_reino_memorias_y_canto_espectral_desde_las_ruinas_de_una_era_Ep%C3%ADlogo_de_La_destrucci%C3%B3n_del_reino_"
+  sitio_nombre: "Academia.edu"
+  sitio: "https://www.academia.edu/143698170/La_destrucci%C3%B3n_del_reino_memorias_y_canto_espectral_desde_las_ruinas_de_una_era_Ep%C3%ADlogo_de_La_destrucci%C3%B3n_del_reino_"
   temas:
     - "Miguel Gutiérrez"
 
@@ -85,9 +80,8 @@
   publicacion: "La premeditación y el azar"
   numero: "Pesopluma · 2024"
   enlace: "https://pesopluma.net/tienda/la-premeditacion-y-el-azar/"
-  enlaces:
-    - texto: "Descargar"
-      url: "https://www.academia.edu/127406936/Pilar_Dughi_Treinta_y_cinco_a%C3%B1os_de_una_vehemente_po%C3%A9tica_de_lo_inesperado_Pr%C3%B3logo_de_La_premeditaci%C3%B3n_y_el_azar_"
+  sitio_nombre: "Academia.edu"
+  sitio: "https://www.academia.edu/127406936/Pilar_Dughi_Treinta_y_cinco_a%C3%B1os_de_una_vehemente_po%C3%A9tica_de_lo_inesperado_Pr%C3%B3logo_de_La_premeditaci%C3%B3n_y_el_azar_"
   temas:
     - "Pilar Dughi"
 
@@ -103,9 +97,8 @@
   publicacion: "Espinela"
   numero: "Núm. 13 · 2025"
   enlace: "https://revistas.pucp.edu.pe/index.php/espinela/es/issue/view/2026"
-  enlaces:
-    - texto: "Revistas PUCP"
-      url: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/32558"
+  sitio_nombre: "Revista Espinela"
+  sitio: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/32558"
   temas:
     - "Gamaliel Churata"
 
@@ -121,9 +114,8 @@
   publicacion: "Archivo Vallejo"
   numero: "Vol. 5 · n.º 9 · 2022"
   enlace: "https://doi.org/10.31381/archivoVallejo.v5n9.5231"
-  enlaces:
-    - texto: "DOI"
-      url: "https://doi.org/10.31381/archivoVallejo.v5n9.5231"
+  sitio_nombre: "DOI"
+  sitio: "https://doi.org/10.31381/archivoVallejo.v5n9.5231"
   temas:
     - "Abraham Valdelomar"
 
@@ -139,9 +131,8 @@
   publicacion: "Espinela"
   numero: "Núm. 10 · 2022"
   enlace: "https://revistas.pucp.edu.pe/index.php/espinela/es/issue/view/1836"
-  enlaces:
-    - texto: "Revistas PUCP"
-      url: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/26178"
+  sitio_nombre: "Revista Espinela"
+  sitio: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/26178"
   temas:
     - "Raúl Zurita"
 
@@ -156,9 +147,8 @@
   publicacion: "Sugoi"
   numero: "Núm. 31 · 2022"
   enlace: "https://www.academia.edu/90781063/Enter_the_Jojos_De_qu%C3%A9_hablamos_cuando_hablamos_de_Jojo"
-  enlaces:
-    - texto: "Academia.edu"
-      url: "https://www.academia.edu/90781063/Enter_the_Jojos_De_qu%C3%A9_hablamos_cuando_hablamos_de_Jojo"
+  sitio_nombre: "Academia.edu"
+  sitio: "https://www.academia.edu/90781063/Enter_the_Jojos_De_qu%C3%A9_hablamos_cuando_hablamos_de_Jojo"
   temas:
     - "Manga y anime"
 
@@ -174,9 +164,8 @@
   publicacion: "Espinela"
   numero: "Núm. 9 · 2021"
   enlace: "https://revistas.pucp.edu.pe/index.php/espinela/es/issue/view/1783"
-  enlaces:
-    - texto: "Revistas PUCP"
-      url: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/25243"
+  sitio_nombre: "Revista Espinela"
+  sitio: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/25243"
   temas:
     - "Mariana Enríquez"
 
@@ -192,9 +181,8 @@
   publicacion: "Red Literaria Peruana"
   numero: "2020"
   enlace: "https://redlitperu.wordpress.com/2020/09/02/el-buho-que-acariciaba-la-penumbra-apuntes-sobre-ave-de-la-noche-de-pilar-dughi/"
-  enlaces:
-    - texto: "Redlit Perú"
-      url: "https://redlitperu.wordpress.com/2020/09/02/el-buho-que-acariciaba-la-penumbra-apuntes-sobre-ave-de-la-noche-de-pilar-dughi/"
+  sitio_nombre: "Redlit Perú"
+  sitio: "https://redlitperu.wordpress.com/2020/09/02/el-buho-que-acariciaba-la-penumbra-apuntes-sobre-ave-de-la-noche-de-pilar-dughi/"
   temas:
     - "Pilar Dughi"
 
@@ -209,9 +197,8 @@
   publicacion: "Guaraguao"
   numero: "Año 29 · n.º 80 · 2025"
   enlace: "https://www.jstor.org/stable/27433686"
-  enlaces:
-    - texto: "JSTOR"
-      url: "https://www.jstor.org/stable/27433686"
+  sitio_nombre: "JSTOR"
+  sitio: "https://www.jstor.org/stable/27433686"
   temas:
     - "Miguel Gutiérrez"
 
@@ -226,11 +213,8 @@
   publicacion: "Círculo de Lectores"
   numero: "Núm. 16 · 2025"
   enlace: "https://www.academia.edu/176675420/Rese%C3%B1a_de_El_mundo_sin_X%C3%B3chitl"
-  enlaces:
-    - texto: "Descargar"
-      url: "https://www.academia.edu/176675420/Rese%C3%B1a_de_El_mundo_sin_X%C3%B3chitl"
-    - texto: "Círculo de Lectores"
-      url: "https://circulodelectores.pe/revista-literaria/miguel-gutierrez/"
+  sitio_nombre: "Academia.edu"
+  sitio: "https://www.academia.edu/176675420/Rese%C3%B1a_de_El_mundo_sin_X%C3%B3chitl"
   temas:
     - "Miguel Gutiérrez"
 
@@ -245,9 +229,8 @@
   publicacion: "Crónicas de la Diversidad"
   numero: "Núm. 11 · 2022"
   enlace: "https://www.academia.edu/127406757/En_el_jard%C3%ADn_de_lirios_entre_la_confidencia_y_la_diversificaci%C3%B3n_del_ensayo_peruano"
-  enlaces:
-    - texto: "Descargar"
-      url: "https://www.academia.edu/127406757/En_el_jard%C3%ADn_de_lirios_entre_la_confidencia_y_la_diversificaci%C3%B3n_del_ensayo_peruano"
+  sitio_nombre: "Academia.edu"
+  sitio: "https://www.academia.edu/127406757/En_el_jard%C3%ADn_de_lirios_entre_la_confidencia_y_la_diversificaci%C3%B3n_del_ensayo_peruano"
 
 - tipo: "tesis"
   anio: "2024"
@@ -259,9 +242,8 @@
   publicacion: "Tesis de maestría"
   numero: "PUCP · 2024"
   enlace: "http://hdl.handle.net/20.500.12404/27503"
-  enlaces:
-    - texto: "Repositorio"
-      url: "http://hdl.handle.net/20.500.12404/27503"
+  sitio_nombre: "Repositorio PUCP"
+  sitio: "http://hdl.handle.net/20.500.12404/27503"
   temas:
     - "Pilar Dughi"
     - "Violencia política"
