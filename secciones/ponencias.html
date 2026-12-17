@@ -1,9 +1,25 @@
 ---
 # Publica la sección «Ponencias y conferencias» en la dirección /ponencias/
-# title y description son lo que Google muestra en sus resultados. El contenido está en _layouts/sitio.html.
+# title y description son lo que Google muestra en sus resultados; h1 e intro, lo que se lee en la franja de título.
 layout: sitio
 seccion: "ponencias"
 permalink: /ponencias/
 title: "Ponencias y conferencias"
 description: "Ponencias y conferencias de Tadeo Palacios en congresos, coloquios y simposios sobre literatura hispanoamericana, narrativa peruana y cultura popular japonesa."
+h1: "Ponencias y conferencias"
+intro: "Participación en congresos, coloquios, simposios y conferencias."
 ---
+<!-- Las ponencias se agregan en _data/ponencias.yml -->
+<div class="hoja">
+<span id="po-recientes"></span><span id="po-anteriores"></span>
+{% assign anio = "" %}<ol class="anios">
+{% for x in site.data.ponencias %}{% if x.anio != anio %}{% if anio != "" %}    </ul>
+  </li>
+{% endif %}{% assign anio = x.anio %}  <li class="anio" id="a-{{ anio }}">
+    <h2>{{ anio }}</h2>
+    <ul>
+{% endif %}      <li id="ponencia-{{ forloop.index }}"><b>{{ x.titulo }}</b><p>{{ x.lugar }}</p></li>
+{% endfor %}    </ul>
+  </li>
+</ol>
+</div>

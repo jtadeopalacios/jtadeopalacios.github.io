@@ -1,9 +1,32 @@
 ---
 # Publica la sección «Ensayos publicados» en la dirección /ensayos/
-# title y description son lo que Google muestra en sus resultados. El contenido está en _layouts/sitio.html.
+# title y description son lo que Google muestra en sus resultados; h1 e intro, lo que se lee en la franja de título.
 layout: sitio
 seccion: "publicaciones"
 permalink: /ensayos/
 title: "Ensayos publicados"
-description: "Capítulos de libro, artículos, reseñas y tesis de Tadeo Palacios sobre Pilar Dughi, Miguel Gutiérrez, Abraham Valdelomar, Mariana Enríquez, Raúl Zurita y Gamaliel Churata."
+description: "Capítulos de libro, artículos, reseñas y tesis de Tadeo Palacios sobre Clorinda Matto de Turner, Pilar Dughi, Miguel Gutiérrez, Abraham Valdelomar, Mariana Enríquez, Raúl Zurita y Gamaliel Churata."
+h1: "Ensayos publicados"
+intro: "Capítulos de libro, ensayos, reseñas y tesis."
 ---
+<!-- Los ensayos se agregan en _data/ensayos.yml -->
+{% assign tipos = "capitulo|Capítulos de libro|p-capitulos,articulo|Artículos y ensayos|p-articulos,resena|Reseñas|p-resenas,tesis|Tesis|p-tesis" | split: "," %}
+<div class="hoja con-indice">
+  <nav class="indice" aria-label="Tipos de publicación">
+{% for t in tipos %}{% assign p = t | split: "|" %}{% assign n = site.data.ensayos | where: "tipo", p[0] %}{% if n.size > 0 %}    <a href="#{{ p[2] }}">{{ p[1] }} <span>{{ n.size }}</span></a>
+{% endif %}{% endfor %}  </nav>
+  <div>
+{% for t in tipos %}{% assign p = t | split: "|" %}{% assign lista = site.data.ensayos | where: "tipo", p[0] %}{% if lista.size > 0 %}    <section class="refs" id="{{ p[2] }}">
+      <h2>{{ p[1] }}</h2>
+      <ul>
+{% for x in lista %}        <li class="ref" id="{{ x.tipo }}-{{ forloop.index }}">
+          <a class="ref-portada" href="{{ x.enlace | escape }}" target="_blank" rel="noopener" aria-label="{{ x.publicacion }}, {{ x.numero }}">{% include portada.html obra=x %}</a>
+          <div>
+            <p class="ref-texto">Palacios, T. ({{ x.anio }}). <b>{{ x.titulo }}</b> {{ x.resto }}{% if x.doi %} <a href="{{ x.doi }}" target="_blank" rel="noopener">{{ x.doi }}</a>{% endif %}</p>
+            <ul class="enlaces">{% for e in x.enlaces %}<li><a href="{{ e.url | escape }}" target="_blank" rel="noopener">{{ e.texto }}</a></li>{% endfor %}<li><button type="button" data-copiar-ref>Copiar referencia</button></li></ul>
+          </div>
+        </li>
+{% endfor %}      </ul>
+    </section>
+{% endif %}{% endfor %}  </div>
+</div>

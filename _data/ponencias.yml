@@ -1,0 +1,105 @@
+# PONENCIAS Y CONFERENCIAS (página /ponencias/)
+# Copia un bloque completo, pégalo arriba de todos y cambia los datos. La página agrupa sola por año.
+#   anio:   año entre comillas
+#   titulo: título de la ponencia. Para cursivas escribe <em>texto</em>
+#   lugar:  congreso, institución, ciudad y fecha
+#   temas:  autores o temas que ayudan al buscador (opcional), por ejemplo ["Pilar Dughi", "Cuento"]
+
+- anio: "2026"
+  titulo: '«De la compasión a la furia: la retórica de las lágrimas en "Ccata Hueqque" de Clorinda Matto de Turner».'
+  lugar: "II Congreso Internacional Clorinda Matto de Turner, PUCP y RIEL–Perú XIX. Cusco, 18 al 20 de noviembre. Miembro del comité organizador."
+
+- anio: "2026"
+  titulo: "«Un dios hambriento y jadeante: derivas del deseo, ritualidad y terror en <em>El cielo de la selva</em> (2023), de Elaine Vilar Madruga»."
+  lugar: "XXXI Coloquio de Estudiantes de Posgrado de Literatura Hispanoamericana, PUCP. Lima, 16 al 18 de septiembre. Miembro del comité organizador."
+
+- anio: "2026"
+  titulo: "«Símbolo, iconografía y gráfica del manga/anime en las movilizaciones sociales peruanas (2020-2025)»."
+  lugar: "XIX Congreso Internacional de ALADAA. Buenos Aires, 19 al 28 de abril."
+  temas: ["Manga y anime"]
+
+- anio: "2025"
+  titulo: "«<em>Dan Da Dan</em> de Yukinobu Tatsu: folklor tradicional, leyenda urbana y <em>weird fiction</em> en el manga y anime contemporáneo»."
+  lugar: "I Simposio Internacional de Estudios Japoneses, CEO–PUCP. Lima, 29 al 31 de octubre."
+  temas: ["Manga y anime"]
+
+- anio: "2025"
+  titulo: '«"El cantar de la Zarca" o la construcción transgresora del sujeto femenino heroico beligerante en la novela <em>La destrucción del reino</em> de Miguel Gutiérrez».'
+  lugar: "XLV Congreso Internacional del IILI, PUCP. Lima, 16 al 19 de julio."
+
+- anio: "2025"
+  titulo: "«Dengue, capitalismo patológico y necropolítica ecocida: una lectura distópica y mutante de <em>La infancia del mundo</em> (2023) de Michel Nieva»."
+  lugar: "XXX Coloquio de Estudiantes de Posgrado de Literatura Hispanoamericana, PUCP. Lima, 4 al 6 de junio."
+
+- anio: "2025"
+  titulo: "«La investigación y el ensayo literario: reflexiones sobre su práctica en la literatura peruana contemporánea a partir de Mario Vargas Llosa y Miguel Gutiérrez». Conferencia invitada."
+  lugar: "Escuela Profesional de Lengua y Literatura, Universidad Nacional de Piura. Piura, 12 de mayo."
+
+- anio: "2025"
+  titulo: '«Subversión, brujería y mujer monstrificada en el relato "Christi nomine invocato"».'
+  lugar: "I Andean and Amazonian Symposium, CLAS, Rutgers University. Nueva Jersey, 25 de abril."
+
+- anio: "2025"
+  titulo: "«<em>Ave de la noche</em> y <em>La premeditación y el azar</em> de Pilar Dughi: reflexiones tras los 29 y 36 años de las publicaciones en el panorama literario». Conversatorio."
+  lugar: "XI Congreso Internacional de Estudiantes de Literatura «Voces y Resistencias», 19 al 22 de marzo."
+
+- anio: "2024"
+  titulo: "«El cantar de la Zarca», sobre el relato homónimo de Miguel Gutiérrez Correa. Conferencia invitada."
+  lugar: "Escuela Profesional de Lengua y Literatura, Universidad Nacional de Piura. Piura, 26 de agosto."
+
+- anio: "2024"
+  titulo: "Taller didáctico «Domina el uso de las Normas APA»."
+  lugar: "Facultad de Derecho y Ciencias Políticas, Universidad Nacional de Piura. Piura, 23 de agosto."
+
+- anio: "2024"
+  titulo: "«Los dilemas de la ficción y el lugar del creador en los mangas <em>Look Back</em> (2021) y <em>Sayonara Eri</em> (2022) de Tatsuki Fujimoto»."
+  lugar: "I Jornada Internacional de Estudios Japoneses, CEO–PUCP. Lima, 25 al 28 de junio."
+  temas: ["Manga y anime"]
+
+- anio: "2024"
+  titulo: '«Subversión, brujería y mujer monstrificada en el relato "Christi nomine invocato"».'
+  lugar: "XXIX Coloquio de Estudiantes de Posgrado de Literatura Hispanoamericana, PUCP. Lima, 22 al 25 de mayo."
+
+- anio: "2023"
+  titulo: "Trayectoria literaria de Pilar Dughi. Conversatorio por los 25 años de <em>Puñales escondidos</em>."
+  lugar: "44.ª Feria del Libro Ricardo Palma, Cámara Peruana del Libro. Lima, 8 de diciembre."
+
+- anio: "2023"
+  titulo: "«Influjo de J. D. Salinger en la narrativa de Guillermo Niño de Guzmán y Pilar Dughi»."
+  lugar: "Coloquio de Estudiantes de Posgrado de Literatura Hispanoamericana, PUCP. Lima, 19 al 21 de abril."
+
+- anio: "2022"
+  titulo: "«<em>Chainsaw Man</em>: un espejo de precarización, sangre y desencanto para un presente envuelto en llamas»."
+  lugar: "Jornadas de Estudios Japoneses, CEO–PUCP. Lima, 8 al 10 de noviembre."
+  temas: ["Manga y anime"]
+
+- anio: "2022"
+  titulo: "Pilar Dughi: «Uno de los trece» y «Kentoripayeni» / Guillermo Niño de Guzmán: «10»."
+  lugar: "Lecturas Peruanas en Casa: «El microrrelato y sus mundos posibles», Biblioteca Mario Vargas Llosa. Modalidad virtual, 1 de febrero."
+
+- anio: "2021"
+  titulo: "«Cultura popular japonesa: <em>shōnen</em>»."
+  lugar: "Ciclo «Japón: cultura popular ayer y hoy», CEO–PUCP. Lima, 9 de diciembre."
+  temas: ["Manga y anime"]
+
+- anio: "2021"
+  titulo: '«"Bajo el agua negra": memoria, desapariciones forzadas y terror lovecraftiano en Argentina».'
+  lugar: "Coloquio de Estudiantes de Posgrado de Literatura Hispanoamericana, PUCP. Lima, 11 y 12 de noviembre."
+  temas: ["Mariana Enríquez"]
+
+- anio: "2021"
+  titulo: "«<em>Shingeki no Kyojin</em>: memoria, guerra y política»."
+  lugar: "Semana del Manga, CEO–PUCP. Lima, 2 de junio."
+  temas: ["Manga y anime"]
+
+- anio: "2020"
+  titulo: '«Violencia de género y estética gótica en "Si haces mal no esperes bien" de Juana Manuela Gorriti».'
+  lugar: "Congreso de Literatura siglos XIX y XX: Romanticismo, Realismo y Modernismo, RIEL–Perú XIX y PUCP. Lima, 19 de diciembre."
+
+- anio: "2020"
+  titulo: "Taller de análisis crítico de literatura y derecho."
+  lugar: "I Taller de Escritura Creativa <em>Fabellae Iuris</em>, Derecho &amp; Sociedad / Grupo Pólemos, PUCP. Lima, 6 y 13 de junio."
+
+- anio: "2017"
+  titulo: "«Mi experiencia lectora con Gabriel García Márquez y Mario Vargas Llosa»."
+  lugar: "Panel «Influencia de los escritores del Boom hispanoamericano en los narradores jóvenes de Piura», Universidad Nacional de Piura. Piura, 29 de agosto."

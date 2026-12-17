@@ -1,0 +1,22 @@
+<!-- PIE DE PÁGINA: secciones de _data/menu.yml y enlaces de _data/perfiles.yml -->
+<footer class="pie">
+  <div class="pie-in">
+    <div class="pie-marca">
+      <strong>Tadeo Palacios</strong>
+      <p>Autor, docente, investigador, editor y abogado</p>
+      <a class="boton claro" href="/cv.pdf" target="_blank" rel="noopener">{% include iconos.html icono="descarga" %}Descargar CV (PDF)</a>
+    </div>
+    <nav class="pie-mapa" aria-label="Mapa del sitio">
+      <div class="pie-ancha"><h2>Secciones</h2><ul>{% for g in site.data.menu %}{% unless g.enlaces %}<li><a href="{{ g.url }}">{{ g.titulo }}</a></li>{% endunless %}{% endfor %}</ul></div>
+{% for g in site.data.menu %}{% if g.enlaces %}      <div><h2>{{ g.titulo }}</h2><ul>{% for e in g.enlaces %}<li><a href="{{ e.url }}">{{ e.titulo }}</a></li>{% endfor %}</ul></div>
+{% endif %}{% endfor %}    </nav>
+    <ul class="pie-perfiles" aria-label="Correo, redes y perfiles académicos">
+{% for p in site.data.perfiles %}      <li><a href="{{ p.url | escape }}" target="_blank" rel="noopener me">{% include iconos.html icono=p.icono %}<span>{{ p.texto }}</span></a></li>
+{% endfor %}    </ul>
+  </div>
+  <div class="pie-base">
+    <span>© {{ site.time | date: "%Y" }} Jesús Tadeo Palacios Valverde</span>
+    <span>{% assign mi = site.time | date: "%-m" | minus: 1 %}Última actualización: {{ site.data.meses[mi] }} de {{ site.time | date: "%Y" }}</span>
+    <a href="#arriba">Volver arriba</a>
+  </div>
+</footer>

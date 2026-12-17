@@ -1,0 +1,24 @@
+# CITAS DE LA CRÍTICA
+#   corta: lo que aparece en la portada
+#   larga: opinión completa en la página de Mañana nunca llega. La cita de Miluska Benavides es el texto de contratapa.
+
+- autor: "Juan Manuel Robles"
+  corta: "«A pesar de su juventud, Tadeo Palacios tiene una prosa tan lograda que podría leerse cantando»."
+  larga: "«A pesar de su juventud, Tadeo Palacios tiene una prosa tan lograda que podría leerse cantando. Vive en ella algo de la oralidad de Oswaldo Reynoso —en <em>Los inocentes</em>— y de la música del hablar de Piura. Pero esta elegancia sutil no es señal de calma: el lenguaje, como un viento que se manifiesta suave solo al principio, va construyendo historias donde el dolor y la ira emergen brutales, con la sensorialidad a flor de piel»."
+
+- autor: "Miluska Benavides"
+  contratapa: true
+  corta: "«Ante todo, <em>Mañana nunca llega</em> es un libro que no teme»."
+  larga: "«Ante todo, <em>Mañana nunca llega</em> es un libro que no teme. No teme construir desde los insumos locales: de la Piura bullente, de su habla, mar, desierto, sueños y miedos; su burocracia y estructuras verticales, que son las del país. No teme tampoco explorar zonas grises y los saldos de la violencia del conflicto armado interno, ni teme devolverle a la ficción la posibilidad de inquirir en lo inmediato —hoy dominio de la crónica—, como la memoria del 14N. <em>Mañana nunca llega</em>, primera entrega de Tadeo Palacios, responde a la urgencia de contar historias a partir de la recuperación de la memoria; construye desde un lenguaje que captura la densidad de la experiencia vivida. A partir de modelos mayores como Pilar Dughi y Miguel Gutiérrez, en los que el individuo es hechura de sus vínculos, Palacios recuerda el pacto histórico de la narrativa peruana con su dimensión política, colectiva y humana»."
+
+- autor: "Katya Adaui"
+  corta: "«Espera, abandono, amor, resistencia, malentendido, pisoteo, lucha. La tarde es ambigua y urgente. La tarde arremete, no es retráctil. Como estos cuentos. Sus colores: rojo fuego; su paisaje: el desierto, el mar y la ciudad; un sabor: tamarindo; y estos lenguajes: la ternura y la cólera»."
+  larga: '«"La tarde ya lo inundaba todo con su sangre", escribe Tadeo. La tarde y su promesa agridulce, materna y paterna. Espera, abandono, amor, resistencia, malentendido, pisoteo, lucha. La tarde es ambigua y urgente. La tarde arremete, no es retráctil. Como estos cuentos. Sus colores: rojo fuego; su paisaje: el desierto, el mar y la ciudad; un sabor: tamarindo; y estos lenguajes: la ternura y la cólera. Cada tarde llega a su mañana, Tadeo, pero el mañana nunca llega».'
+
+- autor: "Diego Trelles Paz"
+  corta: "«Estamos ante un escritor impetuoso, vital, arriesgado que vive la literatura y defiende a muerte esta extraña forma de vida»."
+  larga: "«La irrupción de Tadeo Palacios en el circuito literario con estos poderosos relatos confirma lo que intuíamos los que nos acercamos a sus primeros esbozos: no solo es el vuelo y la innegable calidad de su prosa, estamos ante un escritor impetuoso, vital, arriesgado que vive la literatura y defiende a muerte esta extraña forma de vida»."
+
+- autor: "Christiane Félip Vidal"
+  corta: "«Sin concesiones, con prosa ágil, vigorosa y registros que subvierten con talento las convenciones, los cuentos de Tadeo Palacios Valverde nos hunden en la vorágine de las pasiones humanas»."
+  larga: "«Sin concesiones, con prosa ágil, vigorosa y registros que subvierten con talento las convenciones, los cuentos de Tadeo Palacios Valverde nos hunden en la vorágine de las pasiones humanas que los tiempos de crisis sanitaria y política han acrecentado. Se trata de la radiografía lúcida de una sociedad frente a cuya descomposición resisten con terquedad quienes aún creen que otro mundo es posible»."

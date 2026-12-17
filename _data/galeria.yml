@@ -22,3 +22,18 @@
   youtube: "5RN82l5wHlI"
   titulo: "Tráiler de Mañana nunca llega"
   descripcion: "Pesopluma"
+
+- tipo: "foto"
+  archivo: "/galeria/fil-buenos-aires-1.jpg"
+  titulo: "Presentación de la Antología del cuento peruano"
+  descripcion: "50.ª Feria Internacional del Libro de Buenos Aires"
+
+- tipo: "foto"
+  archivo: "/galeria/fil-buenos-aires-2.jpg"
+  titulo: "Presentación en el espacio de Perú, país invitado de honor"
+  descripcion: "50.ª Feria Internacional del Libro de Buenos Aires"
+
+- tipo: "foto"
+  archivo: "/galeria/fil-buenos-aires-programa.jpg"
+  titulo: "Programa cultural de Perú"
+  descripcion: "50.ª Feria Internacional del Libro de Buenos Aires"

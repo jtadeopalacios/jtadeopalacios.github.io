@@ -1,6 +1,6 @@
 ---
 # Publica la sección «El hipocampo de oro» en la dirección /obra/el-hipocampo-de-oro/
-# title y description son lo que Google muestra en sus resultados. El contenido está en _layouts/sitio.html.
+# title y description son lo que Google muestra en sus resultados; h1 e intro, lo que se lee en la franja de título.
 layout: sitio
 seccion: "el-hipocampo-de-oro"
 permalink: /obra/el-hipocampo-de-oro/
@@ -13,4 +13,30 @@ padre_url: "/obra/"
 tipo: "libro"
 imagen: "/portadas/el-hipocampo-de-oro.jpg"
 imagen_alt: "Portada del manga El hipocampo de oro"
+cintillo: false
 ---
+{% assign libro = site.data.obras | where: "url", page.url | first %}
+<header class="cintillo vino libro">
+  <div class="cintillo-in">
+    <nav class="migas" aria-label="Ubicación"><a href="/obra/">Obra de ficción</a><span aria-hidden="true">/</span><span aria-current="page">{{ page.title }}</span></nav>
+    {% include portada.html obra=libro alt=libro.alt %}
+    <div class="libro-datos">
+      <span class="obra-tipo">{{ libro.tipo }}, {{ libro.anio }}</span>
+      <h1><em>El hipocampo de oro</em></h1>
+      <p><a href="https://linktr.ee/spalaciosart" target="_blank" rel="noopener" title="Portafolio de Sergio Palacios">Sergio Palacios</a> y Tadeo Palacios. Basado en un cuento de Abraham Valdelomar.</p>
+    </div>
+  </div>
+</header>
+<div class="hoja dos">
+  <section>
+    <h2>Sobre la obra</h2>
+    <p class="entradilla">Adaptación al manga del relato «El hipocampo de oro» de Abraham Valdelomar, realizada junto con el ilustrador peruano <a href="https://linktr.ee/spalaciosart" target="_blank" rel="noopener" title="Portafolio de Sergio Palacios">Sergio Palacios</a>. En 2025, la obra quedó entre los doce finalistas del 7.° Concurso Nacional de Narrativa Gráfica, convocado por la Casa de la Literatura Peruana, el Ministerio de Cultura del Perú y la Alianza Francesa.</p>
+  </section>
+  <section>
+    <h2>Video de la Casa de la Literatura Peruana</h2>
+    <div class="incrustado">
+      <iframe src="https://www.instagram.com/p/DdIEwaEjbGv/embed/captioned/" title="Video de la Casa de la Literatura Peruana sobre los finalistas del 7.° Concurso Nacional de Narrativa Gráfica" height="760" scrolling="no" allowtransparency="true" loading="lazy"></iframe>
+    </div>
+    <ul class="enlaces"><li><a href="https://www.instagram.com/p/DdIEwaEjbGv/" target="_blank" rel="noopener">Ver la publicación en Instagram</a></li></ul>
+  </section>
+</div>

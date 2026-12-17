@@ -1,9 +1,25 @@
 ---
 # Publica la sección «Galería» en la dirección /galeria/
-# title y description son lo que Google muestra en sus resultados. El contenido está en _layouts/sitio.html.
+# title y description son lo que Google muestra en sus resultados; h1 e intro, lo que se lee en la franja de título.
 layout: sitio
 seccion: "galeria"
 permalink: /galeria/
 title: "Galería"
 description: "Fotografías y videos de presentaciones, eventos y actividades de Tadeo Palacios."
+h1: "Galería"
+intro: "Fotografías y videos de presentaciones, eventos y actividades."
 ---
+<!-- Las fotos y videos se agregan en _data/galeria.yml; las fotos de eventos llegan solas desde _data/actividades.yml -->
+{% assign actos = site.data.actividades | sort: "fecha" | reverse %}
+<div class="hoja">
+  <div class="filtros" role="group" aria-label="Mostrar" data-filtros="galeria">
+    <button class="ficha" type="button" data-filtro="" data-ancla="g-todo" aria-pressed="true">Todo</button>
+    <button class="ficha" type="button" data-filtro="foto" data-ancla="g-fotos" aria-pressed="false">Fotos</button>
+    <button class="ficha" type="button" data-filtro="video" data-ancla="g-videos" aria-pressed="false">Videos</button>
+    <button class="ficha" type="button" data-filtro="evento" data-ancla="g-eventos" aria-pressed="false">De eventos</button>
+  </div>
+  <div class="galeria" id="galeria" data-visor>
+{% for x in site.data.galeria %}    <button type="button" data-grupo="{% if x.youtube or x.tipo == "video" %}video{% else %}foto{% endif %}"{% if x.youtube %} data-youtube="{{ x.youtube }}"{% elsif x.tipo == "video" %} data-video="{{ x.archivo }}"{% else %} data-foto="{{ x.archivo }}"{% endif %} data-titulo="{{ x.titulo | escape }}" data-detalle="{{ x.descripcion | escape }}">{% if x.youtube %}<img src="https://i.ytimg.com/vi/{{ x.youtube }}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="video-play">{% include iconos.html icono="play" %}</span>{% elsif x.tipo == "video" %}<video src="{{ x.archivo }}#t=0.5" muted preload="metadata"></video><span class="video-play">{% include iconos.html icono="play" %}</span>{% else %}<img src="{{ x.archivo }}" alt="" loading="lazy">{% endif %}<span class="galeria-pie">{{ x.titulo }}</span></button>
+{% endfor %}{% for a in actos %}{% for x in a.fotos %}{% assign src = x.archivo | default: x %}    <button type="button" data-grupo="foto evento" data-foto="{{ src }}" data-titulo="{{ a.titulo | escape }}" data-detalle="{{ x.descripcion | default: a.lugar | escape }}"><img src="{{ src }}" alt="" loading="lazy"><span class="galeria-pie">{{ a.titulo }}</span></button>
+{% endfor %}{% endfor %}  </div>
+</div>

@@ -1,0 +1,14 @@
+<!-- FRANJA DE TÍTULO: cada página indica su encabezado (h1) y su entrada (intro) -->
+{% assign grupo = nil %}{% for g in site.data.menu %}{% if g.url == nav %}{% assign grupo = g %}{% endif %}{% for e in g.enlaces %}{% if e.url == nav %}{% assign grupo = g %}{% endif %}{% endfor %}{% endfor %}
+<header class="cintillo vino">
+  <div class="cintillo-in">
+{% if page.padre or sec == "entrada" %}    <nav class="migas" aria-label="Ubicación">{% if sec == "entrada" %}<a href="/blog/">Blog</a>{% else %}<a href="{{ page.padre_url }}">{{ page.padre }}</a>{% endif %}<span aria-hidden="true">/</span><span aria-current="page">{% if sec == "entrada" %}{{ page.categoria | default: "Ensayo" | escape }}{% else %}{{ page.title }}{% endif %}</span></nav>
+{% endif %}    <h1{% if sec == "entrada" %} class="largo"{% endif %}>{{ page.h1 | default: page.title }}</h1>
+{% if sec == "entrada" %}    <p>{{ page.resumen | escape }}</p>
+    <p class="fecha">{% assign mi = page.date | date: "%-m" | minus: 1 %}<time datetime="{{ page.date | date: "%Y-%m-%d" }}">{{ page.date | date: "%-d" }} de {{ site.data.meses[mi] }} de {{ page.date | date: "%Y" }}</time></p>
+{% elsif page.intro %}    <p>{{ page.intro }}</p>
+{% endif %}  </div>
+{% if grupo.enlaces and page.url == nav %}  <nav class="hermanas" aria-label="{{ grupo.titulo }}"><div class="hermanas-in">
+{% for e in grupo.enlaces %}    <a href="{{ e.url }}"{% if e.url == nav %} aria-current="page"{% endif %}>{{ e.corto | default: e.titulo }}</a>
+{% endfor %}  </div></nav>
+{% endif %}</header>

@@ -1,6 +1,6 @@
 ---
 # Publica la sección «Antología del cuento peruano» en la dirección /obra/antologia-del-cuento-peruano/
-# title y description son lo que Google muestra en sus resultados. El contenido está en _layouts/sitio.html.
+# title y description son lo que Google muestra en sus resultados; h1 e intro, lo que se lee en la franja de título.
 layout: sitio
 seccion: "antologia-del-cuento-peruano"
 permalink: /obra/antologia-del-cuento-peruano/
@@ -13,4 +13,36 @@ padre_url: "/obra/"
 tipo: "libro"
 imagen: "/galeria/fil-buenos-aires-1.jpg"
 imagen_alt: "Tadeo Palacios en la presentación de la Antología del cuento peruano"
+cintillo: false
 ---
+{% assign libro = site.data.obras | where: "url", page.url | first %}
+<header class="cintillo vino libro">
+  <div class="cintillo-in">
+    <nav class="migas" aria-label="Ubicación"><a href="/obra/">Obra de ficción</a><span aria-hidden="true">/</span><span aria-current="page">{{ page.title }}</span></nav>
+    {% include portada.html obra=libro alt=libro.alt %}
+    <div class="libro-datos">
+      <span class="obra-tipo">{{ libro.tipo }}, {{ libro.anio }}</span>
+      <h1><em>Antología del cuento peruano</em></h1>
+      <p>SB editorial. Incluye mi relato «Un par de cuencas vacías» (pp. 166-173).</p>
+      <p class="botones"><a class="boton claro" href="https://www.editorialsb.com/es/productos/antologia-del-cuento-peruano" target="_blank" rel="noopener">Ver en SB editorial</a><a class="boton claro linea" href="https://www.facebook.com/perulee.pe/posts/pfbid034pfgU9khad7Bvs5UZYYsJDaUAgTzUgcZq8sRv8xmUdUc9LNKYCWbkwELyAG1neuXl" target="_blank" rel="noopener">Publicación de Perú Lee</a></p>
+    </div>
+  </div>
+</header>
+<div class="hoja">
+  <section>
+    <h2>Presentación en la Feria Internacional del Libro de Buenos Aires</h2>
+    <p class="entradilla">Volumen presentado en la 50.ª Feria Internacional del Libro de Buenos Aires, en la que Perú fue país invitado de honor. En la presentación participaron Teresa Ruiz Rosas, Ricardo Sumalavia, Kathy Serrano y Tadeo Palacios, con la organización de SB Editorial.</p>
+    <div class="fotos" data-visor>
+      <button type="button" data-foto="/galeria/fil-buenos-aires-1.jpg" data-titulo="Tadeo Palacios durante la presentación del libro."><img src="/galeria/fil-buenos-aires-1.jpg" alt="Tadeo Palacios durante la presentación de la Antología del cuento peruano" loading="lazy"></button>
+      <button type="button" data-foto="/galeria/fil-buenos-aires-2.jpg" data-titulo="Presentación del libro en el espacio de Perú, país invitado de honor."><img src="/galeria/fil-buenos-aires-2.jpg" alt="Presentación de la Antología del cuento peruano en el espacio de Perú, país invitado de honor" loading="lazy"></button>
+      <button type="button" data-foto="/galeria/fil-buenos-aires-programa.jpg" data-titulo="Programa cultural de Perú en la 50.ª Feria Internacional del Libro de Buenos Aires."><img src="/galeria/fil-buenos-aires-programa.jpg" alt="Portada del programa cultural de Perú en la 50.ª Feria Internacional del Libro de Buenos Aires" loading="lazy"></button>
+    </div>
+  </section>
+  <section class="lado">
+    <div><h2>Perú Lee</h2>
+    <p><a href="https://www.facebook.com/perulee.pe/posts/pfbid034pfgU9khad7Bvs5UZYYsJDaUAgTzUgcZq8sRv8xmUdUc9LNKYCWbkwELyAG1neuXl" target="_blank" rel="noopener">Ver la publicación de Perú Lee en Facebook</a></p></div>
+    <div class="incrustado">
+      <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fperulee.pe%2Fposts%2Fpfbid034pfgU9khad7Bvs5UZYYsJDaUAgTzUgcZq8sRv8xmUdUc9LNKYCWbkwELyAG1neuXl&amp;show_text=true&amp;width=500" title="Publicación de Perú Lee sobre la presentación" height="640" scrolling="no" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </section>
+</div>

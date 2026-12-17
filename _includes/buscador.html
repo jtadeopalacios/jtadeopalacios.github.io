@@ -1,0 +1,11 @@
+<!-- BUSCADOR DE TODO EL SITIO: lee /buscador.json, que se arma solo con los archivos de _data y las entradas del blog -->
+<dialog class="buscador" id="buscador" aria-label="Buscar en el sitio">
+  <form class="buscador-campo" role="search">
+    {% include iconos.html icono="lupa" %}
+    <input type="search" id="buscarTexto" placeholder="Autor, obra, ponencia, curso…" aria-label="Buscar en el sitio" autocomplete="off" spellcheck="false">
+    <button class="boton-icono" type="button" data-cerrar aria-label="Cerrar el buscador">{% include iconos.html icono="cerrar" %}</button>
+  </form>
+  <div class="buscador-temas"><span>Prueba con</span>{% for t in site.data.temas %}<button type="button" data-buscar="{{ t }}">{{ t }}</button>{% endfor %}</div>
+  <p class="buscador-estado" id="buscarEstado" role="status" aria-live="polite"></p>
+  <div class="buscador-lista" id="buscarLista"></div>
+</dialog>

@@ -1,9 +1,36 @@
 ---
 # Publica la sección «Obra de ficción» en la dirección /obra/
-# title y description son lo que Google muestra en sus resultados. El contenido está en _layouts/sitio.html.
+# title y description son lo que Google muestra en sus resultados; h1 e intro, lo que se lee en la franja de título.
 layout: sitio
 seccion: "obra"
 permalink: /obra/
 title: "Obra de ficción"
 description: "Libros, antologías, mangas, ediciones críticas y relatos traducidos de Tadeo Palacios, autor del libro de cuentos Mañana nunca llega (Pesopluma, 2021)."
+h1: "Obra de ficción"
+intro: "Libro de cuentos, relatos en antologías, guion de manga, ediciones críticas y relatos traducidos."
 ---
+<!-- Las obras se agregan en _data/obras.yml -->
+<div class="hoja">
+  <div class="filtros" role="group" aria-label="Mostrar" data-filtros="obras">
+    <button class="ficha" type="button" data-filtro="" aria-pressed="true">Todo <span>{{ site.data.obras.size }}</span></button>
+{% assign grupos = "cuentos|Cuentos y antologías|o-libros,manga|Manga|o-manga,ediciones|Ediciones críticas|o-ediciones,traducciones|Traducciones|o-traducidos" | split: "," %}{% for g in grupos %}{% assign p = g | split: "|" %}{% assign n = site.data.obras | where: "grupo", p[0] %}{% if n.size > 0 %}    <button class="ficha" type="button" data-filtro="{{ p[0] }}" data-ancla="{{ p[2] }}" aria-pressed="false">{{ p[1] }} <span>{{ n.size }}</span></button>
+{% endif %}{% endfor %}  </div>
+  <ul class="obras" id="obras">
+{% for o in site.data.obras %}{% assign ini = o.url | slice: 0, 1 %}    <li class="obra" id="obra-{{ forloop.index }}" data-grupo="{{ o.grupo }}">
+      <a class="obra-portada" href="{{ o.url | escape }}"{% if ini != "/" %} target="_blank" rel="noopener"{% endif %}>{% include portada.html obra=o alt=o.alt %}</a>
+      <div class="obra-datos">
+        <span class="obra-tipo">{{ o.tipo }}, {{ o.anio }}</span>
+        <h2{% if o.relato %} class="relato"{% endif %}>{{ o.titulo }}</h2>
+        <p>{{ o.detalle }}</p>
+{% if o.url == "/obra/manana-nunca-llega/" %}        <blockquote><p>{{ site.data.citas[0].corta }}</p><footer>{{ site.data.citas[0].autor }}</footer></blockquote>
+{% endif %}        <ul class="enlaces">{% for e in o.enlaces %}{% assign i2 = e.url | slice: 0, 1 %}<li><a href="{{ e.url | escape }}"{% if i2 != "/" %} target="_blank" rel="noopener"{% endif %}>{{ e.texto }}</a></li>{% endfor %}</ul>
+      </div>
+    </li>
+{% endfor %}  </ul>
+</div>
+<section class="franja vino">
+  <div class="hoja trailer">
+    <div><h2>Tráiler de <em>Mañana nunca llega</em></h2><p>Libro de cuentos. Pesopluma, 2021.</p><a class="boton claro" href="/obra/manana-nunca-llega/">Lo que dicen del libro</a></div>
+    {% include video.html codigo="5RN82l5wHlI" titulo="el tráiler de Mañana nunca llega" %}
+  </div>
+</section>

@@ -1,0 +1,39 @@
+# DOCENCIA (página /docencia/)
+# Copia un bloque completo, pégalo arriba de todos y cambia los datos. La página agrupa sola por año.
+#   fechas: meses en que se dictó, por ejemplo "octubre a diciembre de 2026" (opcional)
+
+- periodo: "2026-II"
+  anio: "2026"
+  curso: "Vínculos masculinos apasionados: deseo, amistad y rivalidad en el manga y el anime contemporáneos (1970-2025)"
+  lugar: "Centro de Estudios Orientales, Dirección de Educación Continua, PUCP. Área de cultura popular japonesa."
+  fechas: "octubre a diciembre de 2026"
+
+- periodo: "2025-II"
+  anio: "2025"
+  curso: "Mecanismos de la ficción en el manga y el anime contemporáneos"
+  lugar: "Centro de Estudios Orientales, Dirección de Educación Continua, PUCP. Área de cultura popular japonesa."
+  fechas: "octubre a diciembre de 2025"
+
+- periodo: "2024-II"
+  anio: "2024"
+  curso: "Taller de Escritura Creativa"
+  lugar: "Universidad Nacional de Piura. Docente instructor."
+  fechas: "octubre de 2024 a enero de 2025"
+
+- periodo: "2024-II"
+  anio: "2024"
+  curso: "Derechos Humanos · Ciencia Política · Historia del Derecho"
+  lugar: "Facultad de Derecho, Universidad Tecnológica del Perú. Docente contratado."
+  fechas: "septiembre de 2024 a febrero de 2025"
+
+- periodo: "2022-II"
+  anio: "2022"
+  curso: "Técnicas de Escritura: Cuento"
+  lugar: "Maestría en Escritura Creativa, Escuela de Posgrado, PUCP. Asistente de docencia del Dr. Ezio Neyra."
+  fechas: "agosto a diciembre de 2022"
+
+- periodo: "2021-II"
+  anio: "2021"
+  curso: "Técnicas de Escritura: Novela"
+  lugar: "Maestría en Escritura Creativa, Escuela de Posgrado, PUCP. Asistente de docencia del Dr. Ezio Neyra."
+  fechas: "septiembre a diciembre de 2021"

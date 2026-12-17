@@ -1,0 +1,233 @@
+# ENSAYOS PUBLICADOS (página /ensayos/)
+# Copia un bloque completo, pégalo arriba de todos y cambia los datos. La referencia se arma sola:
+#   Palacios, T. (anio). titulo resto doi
+# Campos:
+#   tipo:        "capitulo", "articulo", "resena" o "tesis"
+#   anio:        año entre comillas
+#   titulo:      título, con su punto final. Para cursivas escribe <em>texto</em>
+#   resto:       lo que sigue en la referencia (revista, volumen, páginas, editorial)
+#   doi:         enlace del DOI o del repositorio (opcional)
+#   portada:     imagen de la publicación: una ruta como "/portadas/archivo.jpg" o una dirección web (opcional)
+#   publicacion y numero: texto que aparece en lugar de la portada cuando la imagen no carga
+#   enlace:      dirección que se abre al pulsar la portada
+#   enlaces:     botones que acompañan la referencia
+#   temas:       autores o temas tratados; alimentan el buscador del sitio
+
+- tipo: "articulo"
+  anio: "2026"
+  titulo: "La retórica de las lágrimas en «Ccata Hueqque» de Clorinda Matto de Turner."
+  resto: "<em>Espinela</em>, (14), 50-57."
+  publicacion: "Espinela"
+  numero: "Núm. 14 · 2026"
+  enlace: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/35647"
+  enlaces:
+    - texto: "Revistas PUCP"
+      url: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/35647"
+  temas:
+    - "Clorinda Matto de Turner"
+
+- tipo: "capitulo"
+  anio: "2025"
+  titulo: "El influjo salingeriano en Guillermo Niño de Guzmán y Pilar Dughi: suicidio, género y violencia."
+  resto: "En M. Mascarell García, M. Arriaga Flórez y F. Denegri (Eds.), <em>Textos olvidados. Archivos periféricos y archivos inusuales</em> (pp. 391-396). Dykinson."
+  doi: "https://doi.org/10.2307/jj.34829385"
+  portada: "https://www.dykinson.com/wp-content/uploads/2026/06/979-13-7006-479-2.jpg"
+  alt: "Portada de Textos olvidados. Archivos periféricos y archivos inusuales"
+  publicacion: "Textos olvidados"
+  numero: "Dykinson · 2025"
+  enlace: "https://www.dykinson.com/libros/textos-olvidados-archivos-perifericos-y-archivos-inusuales-9791370064792/"
+  enlaces:
+    - texto: "Leer"
+      url: "https://www.academia.edu/144011586/El_influjo_salingeriano_en_Guillermo_Ni%C3%B1o_de_Guzm%C3%A1n_y_Pilar_Dughi_suicidio_g%C3%A9nero_y_violencia"
+    - texto: "Dykinson"
+      url: "https://www.dykinson.com/libros/textos-olvidados-archivos-perifericos-y-archivos-inusuales-9791370064792/"
+  temas:
+    - "Guillermo Niño de Guzmán"
+    - "Pilar Dughi"
+    - "J. D. Salinger"
+
+- tipo: "capitulo"
+  anio: "2025"
+  titulo: "<em>La destrucción del reino</em>: memorias y canto espectral desde las ruinas de una era [Epílogo]."
+  resto: "En M. Gutiérrez, <em>La destrucción del reino</em> (pp. 243-263). Pesopluma."
+  portada: "https://i0.wp.com/pesopluma.net/web007/wp-content/uploads/la-destruccion-del-reino-miguel-gutierrez-pesopluma.png?fit=340%2C435&ssl=1"
+  alt: "Portada de La destrucción del reino"
+  recorte: "0.116, 0.098, 0.098, 0.033"
+  publicacion: "La destrucción del reino"
+  numero: "Pesopluma · 2025"
+  enlace: "https://pesopluma.net/tienda/la-destruccion-del-reino/"
+  enlaces:
+    - texto: "Leer"
+      url: "https://www.academia.edu/143698170/La_destrucci%C3%B3n_del_reino_memorias_y_canto_espectral_desde_las_ruinas_de_una_era_Ep%C3%ADlogo_de_La_destrucci%C3%B3n_del_reino_"
+  temas:
+    - "Miguel Gutiérrez"
+
+- tipo: "capitulo"
+  anio: "2024"
+  titulo: "Treinta y cinco años de una vehemente poética de lo inesperado [Prólogo]."
+  resto: "En P. Dughi, <em>La premeditación y el azar</em> (pp. 9-35). Pesopluma."
+  portada: "https://i0.wp.com/pesopluma.net/web007/wp-content/uploads/la-premeditacion-y-el-azar-pilar-dughi.png?fit=340%2C435&ssl=1"
+  alt: "Portada de La premeditación y el azar"
+  recorte: "0.137, 0.125, 0.081, 0.037"
+  publicacion: "La premeditación y el azar"
+  numero: "Pesopluma · 2024"
+  enlace: "https://pesopluma.net/tienda/la-premeditacion-y-el-azar/"
+  enlaces:
+    - texto: "Leer"
+      url: "https://www.academia.edu/127406936/Pilar_Dughi_Treinta_y_cinco_a%C3%B1os_de_una_vehemente_po%C3%A9tica_de_lo_inesperado_Pr%C3%B3logo_de_La_premeditaci%C3%B3n_y_el_azar_"
+  temas:
+    - "Pilar Dughi"
+
+- tipo: "articulo"
+  anio: "2025"
+  titulo: "El ahayu-watan, la muerte germinal y el retorno del hijo difunto en el poema «Epopeya del qe buelbe» de Gamaliel Churata."
+  resto: "<em>Espinela</em>, (13), 46-53."
+  portada: "https://revistas.pucp.edu.pe/public/journals/70/cover_issue_2026_es_ES.png"
+  alt: "Portada de Espinela, número 13"
+  publicacion: "Espinela"
+  numero: "Núm. 13 · 2025"
+  enlace: "https://revistas.pucp.edu.pe/index.php/espinela/es/issue/view/2026"
+  enlaces:
+    - texto: "Revistas PUCP"
+      url: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/32558"
+  temas:
+    - "Gamaliel Churata"
+
+- tipo: "articulo"
+  anio: "2022"
+  titulo: "«El beso de Evans»: la influencia del dandismo en un cuento de Abraham Valdelomar."
+  resto: "<em>Archivo Vallejo</em>, <em>5</em>(9), 133-164."
+  doi: "https://doi.org/10.31381/archivoVallejo.v5n9.5231"
+  portada: "/portadas/archivo-vallejo-9.jpg"
+  alt: "Portada de Archivo Vallejo, volumen 5, número 9"
+  publicacion: "Archivo Vallejo"
+  numero: "Vol. 5 · n.º 9 · 2022"
+  enlace: "https://doi.org/10.31381/archivoVallejo.v5n9.5231"
+  enlaces:
+    - texto: "DOI"
+      url: "https://doi.org/10.31381/archivoVallejo.v5n9.5231"
+  temas:
+    - "Abraham Valdelomar"
+
+- tipo: "articulo"
+  anio: "2022"
+  titulo: "Cuerpo atormentado y necropolítica en <em>Purgatorio</em> (1979) de Raúl Zurita."
+  resto: "<em>Espinela</em>, (10), 60-68."
+  portada: "https://revistas.pucp.edu.pe/public/journals/70/cover_issue_1836_es_ES.jpg"
+  alt: "Portada de Espinela, número 10"
+  publicacion: "Espinela"
+  numero: "Núm. 10 · 2022"
+  enlace: "https://revistas.pucp.edu.pe/index.php/espinela/es/issue/view/1836"
+  enlaces:
+    - texto: "Revistas PUCP"
+      url: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/26178"
+  temas:
+    - "Raúl Zurita"
+
+- tipo: "articulo"
+  anio: "2022"
+  titulo: "Enter the Jojos: ¿De qué hablamos cuando hablamos de Jojo?"
+  resto: "<em>Sugoi</em>, (31), 46-49."
+  portada: "/portadas/sugoi-31.jpg"
+  alt: "Portada de Sugoi, número 31"
+  publicacion: "Sugoi"
+  numero: "Núm. 31 · 2022"
+  enlace: "https://www.academia.edu/90781063/Enter_the_Jojos_De_qu%C3%A9_hablamos_cuando_hablamos_de_Jojo"
+  enlaces:
+    - texto: "Academia.edu"
+      url: "https://www.academia.edu/90781063/Enter_the_Jojos_De_qu%C3%A9_hablamos_cuando_hablamos_de_Jojo"
+  temas:
+    - "Manga y anime"
+
+- tipo: "articulo"
+  anio: "2021"
+  titulo: "«Bajo el agua negra» de Mariana Enríquez: memoria, desapariciones forzadas y terror lovecraftiano en Argentina."
+  resto: "<em>Espinela</em>, (9), 52-59."
+  portada: "https://revistas.pucp.edu.pe/public/journals/70/cover_issue_1783_es_ES.jpg"
+  alt: "Portada de Espinela, número 9"
+  publicacion: "Espinela"
+  numero: "Núm. 9 · 2021"
+  enlace: "https://revistas.pucp.edu.pe/index.php/espinela/es/issue/view/1783"
+  enlaces:
+    - texto: "Revistas PUCP"
+      url: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/25243"
+  temas:
+    - "Mariana Enríquez"
+
+- tipo: "articulo"
+  anio: "2020"
+  titulo: "El búho que acariciaba la penumbra: apuntes sobre <em>Ave de la noche</em> de Pilar Dughi."
+  resto: "<em>Red Literaria Peruana</em>."
+  portada: "https://redlitperu.wordpress.com/wp-content/uploads/2021/05/cropped-logo-fondo-blanco-redlit.png?w=270"
+  alt: "Logotipo de la Red Literaria Peruana"
+  logo: true
+  publicacion: "Red Literaria Peruana"
+  numero: "2020"
+  enlace: "https://redlitperu.wordpress.com/2020/09/02/el-buho-que-acariciaba-la-penumbra-apuntes-sobre-ave-de-la-noche-de-pilar-dughi/"
+  enlaces:
+    - texto: "Leer"
+      url: "https://redlitperu.wordpress.com/2020/09/02/el-buho-que-acariciaba-la-penumbra-apuntes-sobre-ave-de-la-noche-de-pilar-dughi/"
+  temas:
+    - "Pilar Dughi"
+
+- tipo: "resena"
+  anio: "2025"
+  titulo: "[Reseña del libro <em>La violencia del tiempo</em>, por M. Gutiérrez]."
+  resto: "<em>Guaraguao</em>, <em>29</em>(80), 241-244."
+  portada: "/portadas/guaraguao-80.jpg"
+  alt: "Portada de Guaraguao, número 80"
+  publicacion: "Guaraguao"
+  numero: "Año 29 · n.º 80 · 2025"
+  enlace: "https://www.jstor.org/stable/27433686"
+  enlaces:
+    - texto: "JSTOR"
+      url: "https://www.jstor.org/stable/27433686"
+  temas:
+    - "Miguel Gutiérrez"
+
+- tipo: "resena"
+  anio: "2025"
+  titulo: "El mundo sin Xóchitl."
+  resto: "<em>Círculo de Lectores</em>, (16), 8."
+  portada: "https://attachments.academia-assets.com/134653387/thumbnails/1.jpg"
+  alt: "Portada de Círculo de Lectores, número 16"
+  publicacion: "Círculo de Lectores"
+  numero: "Núm. 16 · 2025"
+  enlace: "https://www.academia.edu/176675420/Rese%C3%B1a_de_El_mundo_sin_X%C3%B3chitl"
+  enlaces:
+    - texto: "Leer"
+      url: "https://www.academia.edu/176675420/Rese%C3%B1a_de_El_mundo_sin_X%C3%B3chitl"
+    - texto: "Círculo de Lectores"
+      url: "https://circulodelectores.pe/revista-literaria/miguel-gutierrez/"
+  temas:
+    - "Miguel Gutiérrez"
+
+- tipo: "resena"
+  anio: "2022"
+  titulo: "En el jardín de lirios: entre la confidencia y la diversificación del ensayo peruano."
+  resto: "<em>Crónicas de la Diversidad</em>, (11), 48-49."
+  portada: "https://attachments.academia-assets.com/134653482/thumbnails/1.jpg"
+  alt: "Portada de Crónicas de la Diversidad, número 11"
+  publicacion: "Crónicas de la Diversidad"
+  numero: "Núm. 11 · 2022"
+  enlace: "https://www.academia.edu/127406757/En_el_jard%C3%ADn_de_lirios_entre_la_confidencia_y_la_diversificaci%C3%B3n_del_ensayo_peruano"
+  enlaces:
+    - texto: "Leer"
+      url: "https://www.academia.edu/127406757/En_el_jard%C3%ADn_de_lirios_entre_la_confidencia_y_la_diversificaci%C3%B3n_del_ensayo_peruano"
+
+- tipo: "tesis"
+  anio: "2024"
+  titulo: "<em>La representación del sujeto femenino alzado en armas y militante en los cuentos de la violencia política de Pilar Dughi</em>"
+  resto: "[Tesis de maestría, Pontificia Universidad Católica del Perú]."
+  doi: "http://hdl.handle.net/20.500.12404/27503"
+  portada: "/portadas/tesis-maestria.jpg"
+  alt: "Portada de la tesis de maestría"
+  publicacion: "Tesis de maestría"
+  numero: "PUCP · 2024"
+  enlace: "http://hdl.handle.net/20.500.12404/27503"
+  enlaces:
+    - texto: "Repositorio"
+      url: "http://hdl.handle.net/20.500.12404/27503"
+  temas:
+    - "Pilar Dughi"
+    - "Violencia política"
