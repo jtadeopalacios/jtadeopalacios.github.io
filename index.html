@@ -36,7 +36,7 @@ description: "Tadeo Palacios (Jesús Tadeo Palacios Valverde), escritor e invest
     <div class="flechas"><button type="button" class="boton-icono" data-mover="-1" aria-controls="estanteLista" aria-label="Ver portadas anteriores">{% include iconos.html icono="izquierda" %}</button><button type="button" class="boton-icono" data-mover="1" aria-controls="estanteLista" aria-label="Ver más portadas">{% include iconos.html icono="derecha" %}</button></div>
   </div>
   <ul class="estante-lista" id="estanteLista" tabindex="0" aria-label="Portadas">
-{% for o in site.data.obras %}{% assign ini = o.url | slice: 0, 1 %}    <li><a href="{{ o.url | escape }}"{% if ini != "/" %} target="_blank" rel="noopener"{% endif %}>{% include portada.html obra=o %}<b{% if o.relato %} class="relato"{% endif %}>{{ o.titulo }}</b><span>{{ o.tipo }}, {{ o.anio }}</span></a></li>
+{% for o in site.data.obras %}{% if o.video %}{% continue %}{% endif %}{% assign ini = o.url | slice: 0, 1 %}    <li><a href="{{ o.url | escape }}"{% if ini != "/" %} target="_blank" rel="noopener"{% endif %}>{% include portada.html obra=o %}<b{% if o.relato %} class="relato"{% endif %}>{{ o.titulo }}</b><span>{{ o.tipo }}, {{ o.anio }}</span></a></li>
 {% endfor %}  </ul>
 </section>
 
