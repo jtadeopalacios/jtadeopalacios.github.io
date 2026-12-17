@@ -88,8 +88,10 @@
   lugar: "Escuela Profesional de Lengua y Literatura, Facultad de Ciencias Sociales y Educación. Piura"
   descripcion: "«La investigación y el ensayo literario: reflexiones sobre su práctica en la literatura peruana contemporánea a partir de Mario Vargas Llosa y Miguel Gutiérrez»."
   linkedin: ""
-  instagram: ""
+  instagram: "https://www.instagram.com/p/DKsQZfVRpiG/"
   enlace: ""
+  fotos:
+    - "/galeria/unp-conferencia-2025.jpg"
 
 - fecha: "2025-04-25"
   titulo: "I Andean and Amazonian Symposium 2025"
