@@ -23,7 +23,7 @@ intro: "Capítulos de libro, ensayos, reseñas y tesis."
           <a class="ref-portada" href="{{ x.enlace | escape }}" target="_blank" rel="noopener" aria-label="{{ x.publicacion }}, {{ x.numero }}">{% include portada.html obra=x %}</a>
           <div>
             <p class="ref-texto">Palacios, T. ({{ x.anio }}). <b>{{ x.titulo }}</b> {{ x.resto }}{% if x.doi %} <a href="{{ x.doi }}" target="_blank" rel="noopener">{{ x.doi }}</a>{% endif %}</p>
-            <ul class="enlaces">{% for e in x.enlaces %}<li><a href="{{ e.url | escape }}" target="_blank" rel="noopener">{{ e.texto }}</a></li>{% endfor %}<li><button type="button" data-copiar-ref>Copiar referencia</button></li></ul>
+            <ul class="enlaces">{% if x.entrada %}<li><a class="leer-blog" href="{{ '/blog/' | append: x.entrada | append: '/' | relative_url }}">Leer en el blog</a></li>{% endif %}{% for e in x.enlaces %}<li><a href="{{ e.url | escape }}" target="_blank" rel="noopener">{{ e.texto }}</a></li>{% endfor %}<li><button type="button" data-copiar-ref>Copiar referencia</button></li></ul>
           </div>
         </li>
 {% endfor %}      </ul>
