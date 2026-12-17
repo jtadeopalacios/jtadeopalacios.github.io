@@ -4,7 +4,7 @@
   <div class="cintillo-in">
 {% if page.padre or sec == "entrada" %}    <nav class="migas" aria-label="Ubicación">{% if sec == "entrada" %}<a href="/blog/">Blog</a>{% else %}<a href="{{ page.padre_url }}">{{ page.padre }}</a>{% endif %}<span aria-hidden="true">/</span><span aria-current="page">{% if sec == "entrada" %}{{ page.categoria | default: "Ensayo" | escape }}{% else %}{{ page.title }}{% endif %}</span></nav>
 {% endif %}    <h1{% if sec == "entrada" %} class="largo"{% endif %}>{{ page.h1 | default: page.title }}</h1>
-{% if sec == "entrada" %}    <p>{{ page.resumen | escape }}</p>
+{% if sec == "entrada" %}    <p>{{ page.bajada | default: page.resumen | escape }}</p>
     <p class="fecha">{% assign mi = page.date | date: "%-m" | minus: 1 %}<time datetime="{{ page.date | date: "%Y-%m-%d" }}">{{ page.date | date: "%-d" }} de {{ site.data.meses[mi] }} de {{ page.date | date: "%Y" }}</time></p>
 {% elsif page.intro %}    <p>{{ page.intro }}</p>
 {% endif %}  </div>
