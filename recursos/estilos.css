@@ -629,3 +629,13 @@ html:not(.js) .blog-filtros { display: none; }
   .cintillo, .inicio, .franja { background: none; color: #000; }
   .cintillo::before, .inicio::before, .franja::before { display: none; }
 }
+
+/* Ilustraciones dentro de las entradas */
+.prosa .fig { margin: 2em 0; max-width: 40em; }
+.prosa .fig img { display: block; width: 100%; height: auto; }
+.prosa .fig-vert img { max-width: 300px; }
+.prosa .fig + .fig { margin-top: 0; }
+.prosa .fig:has(img + img) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.prosa .fig:has(img + img) figcaption { grid-column: 1 / -1; }
+.prosa .fig.fig-par img { max-width: 100%; }
+.prosa .fig figcaption { margin-top: .6em; font-size: 15px; line-height: 1.45; color: var(--tinta-2); }
