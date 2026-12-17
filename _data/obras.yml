@@ -1,7 +1,7 @@
 # OBRA DE FICCIÓN (página /obra/ y estante de la portada)
 # Copia un bloque completo, pégalo donde quieras que aparezca y cambia los datos. El orden de esta lista es el orden del sitio.
 # Campos:
-#   grupo:      "cuentos", "manga", "ediciones" o "traducciones" (decide en qué filtro aparece)
+#   grupo:      "cuentos", "manga", "ediciones", "traducciones" o "audiolibro" (decide en qué filtro aparece)
 #   tipo:       texto que se lee junto al año, por ejemplo "Antología"
 #   anio:       año entre comillas
 #   titulo:     título de la obra
@@ -11,6 +11,7 @@
 #   portada:    una ruta como "/portadas/archivo.jpg" o una dirección web
 #   proporcion: ancho dividido entre alto de la portada, por ejemplo 0.667 (opcional)
 #   recorte:    márgenes vacíos de la imagen: izquierda, derecha, arriba, abajo (opcional)
+#   video:      código de YouTube; en lugar de la portada se muestra el reproductor (para audiolibros; no aparece en el estante de la portada)
 #   url:        página que se abre al pulsar la portada
 #   enlaces:    enlaces que acompañan la ficha
 #   temas:      autores o temas; alimentan el buscador del sitio (opcional)
@@ -50,6 +51,22 @@
       url: "/obra/antologia-del-cuento-peruano/"
     - texto: "SB editorial"
       url: "https://www.editorialsb.com/es/productos/antologia-del-cuento-peruano"
+
+- grupo: "audiolibro"
+  tipo: "Audiolibro"
+  anio: "2023"
+  titulo: "«Un par de cuencas vacías»"
+  relato: true
+  detalle: "Proyecto Audiorrelatos, episodio 1. Lectura en mi voz del cuento incluido en <em>Mañana nunca llega</em> (Pesopluma, 2021). Duración: 18 minutos."
+  video: "ul_58WXLDgw"
+  url: "https://www.youtube.com/watch?v=ul_58WXLDgw"
+  enlaces:
+    - texto: "Ver en YouTube"
+      url: "https://www.youtube.com/watch?v=ul_58WXLDgw"
+    - texto: "Escuchar en Spotify"
+      url: "https://open.spotify.com/episode/3EnzqBH3a7KVsYU6kE84xs"
+  temas:
+    - "Audiorrelato"
 
 - grupo: "manga"
   tipo: "Manga inédito"
