@@ -11,6 +11,7 @@
 #   publicacion y numero: texto que aparece en lugar de la portada cuando la imagen no carga
 #   enlace:      dirección que se abre al pulsar la portada
 #   entrada:     nombre (slug) de la entrada del blog con el texto completo; añade el botón «Leer en el blog» (opcional)
+#   pdf:         ruta del archivo original (PDF) subido a la carpeta archivos; añade el botón «Descargar original» (opcional)
 #   enlaces:     botones que acompañan la referencia
 #   temas:       autores o temas tratados; alimentan el buscador del sitio
 
@@ -19,6 +20,7 @@
   titulo: "La retórica de las lágrimas en «Ccata Hueqque» de Clorinda Matto de Turner."
   resto: "<em>Espinela</em>, (14), 50-57."
   entrada: "la-retorica-de-las-lagrimas-en-ccata-hueqque"
+  pdf: "/archivos/la-retorica-de-las-lagrimas-en-ccata-hueqque.pdf"
   portada: "/portadas/espinela-14.jpg"
   alt: "Portada de Espinela, número 14"
   proporcion: 0.706
@@ -37,6 +39,7 @@
   resto: "En M. Mascarell García, M. Arriaga Flórez y F. Denegri (Eds.), <em>Textos olvidados. Archivos periféricos y archivos inusuales</em> (pp. 391-396). Dykinson."
   doi: "https://doi.org/10.2307/jj.34829385"
   entrada: "el-influjo-salingeriano-en-guillermo-nino-de-guzman-y-pilar-dughi"
+  pdf: "/archivos/el-influjo-salingeriano-en-guillermo-nino-de-guzman-y-pilar-dughi.pdf"
   portada: "https://www.dykinson.com/wp-content/uploads/2026/06/979-13-7006-479-2.jpg"
   alt: "Portada de Textos olvidados. Archivos periféricos y archivos inusuales"
   publicacion: "Textos olvidados"
@@ -57,6 +60,7 @@
   titulo: "<em>La destrucción del reino</em>: memorias y canto espectral desde las ruinas de una era [Epílogo]."
   resto: "En M. Gutiérrez, <em>La destrucción del reino</em> (pp. 243-263). Pesopluma."
   entrada: "la-destruccion-del-reino-memorias-y-canto-espectral"
+  pdf: "/archivos/la-destruccion-del-reino-memorias-y-canto-espectral.pdf"
   portada: "https://i0.wp.com/pesopluma.net/web007/wp-content/uploads/la-destruccion-del-reino-miguel-gutierrez-pesopluma.png?fit=340%2C435&ssl=1"
   alt: "Portada de La destrucción del reino"
   recorte: "0.116, 0.098, 0.098, 0.033"
@@ -74,6 +78,7 @@
   titulo: "Treinta y cinco años de una vehemente poética de lo inesperado [Prólogo]."
   resto: "En P. Dughi, <em>La premeditación y el azar</em> (pp. 9-35). Pesopluma."
   entrada: "treinta-y-cinco-anos-de-una-vehemente-poetica-de-lo-inesperado"
+  pdf: "/archivos/treinta-y-cinco-anos-de-una-vehemente-poetica-de-lo-inesperado.pdf"
   portada: "https://i0.wp.com/pesopluma.net/web007/wp-content/uploads/la-premeditacion-y-el-azar-pilar-dughi.png?fit=340%2C435&ssl=1"
   alt: "Portada de La premeditación y el azar"
   recorte: "0.137, 0.125, 0.081, 0.037"
@@ -91,6 +96,7 @@
   titulo: "El ahayu-watan, la muerte germinal y el retorno del hijo difunto en el poema «Epopeya del qe buelbe» de Gamaliel Churata."
   resto: "<em>Espinela</em>, (13), 46-53."
   entrada: "el-ahayu-watan-la-muerte-germinal-y-el-retorno-del-hijo-difunto"
+  pdf: "/archivos/el-ahayu-watan-la-muerte-germinal-y-el-retorno-del-hijo-difunto.pdf"
   portada: "/portadas/espinela-13.jpg"
   alt: "Portada de Espinela, número 13"
   proporcion: 0.706
@@ -109,6 +115,7 @@
   resto: "<em>Archivo Vallejo</em>, <em>5</em>(9), 133-164."
   doi: "https://doi.org/10.31381/archivoVallejo.v5n9.5231"
   entrada: "el-beso-de-evans-la-influencia-del-dandismo"
+  pdf: "/archivos/el-beso-de-evans-la-influencia-del-dandismo.pdf"
   portada: "/portadas/archivo-vallejo-9.jpg"
   alt: "Portada de Archivo Vallejo, volumen 5, número 9"
   publicacion: "Archivo Vallejo"
@@ -125,6 +132,7 @@
   titulo: "Cuerpo atormentado y necropolítica en <em>Purgatorio</em> (1979) de Raúl Zurita."
   resto: "<em>Espinela</em>, (10), 60-68."
   entrada: "cuerpo-atormentado-y-necropolitica-en-purgatorio"
+  pdf: "/archivos/cuerpo-atormentado-y-necropolitica-en-purgatorio.pdf"
   portada: "/portadas/espinela-10.jpg"
   alt: "Portada de Espinela, número 10"
   proporcion: 0.706
@@ -142,6 +150,7 @@
   titulo: "Enter the Jojos: ¿De qué hablamos cuando hablamos de Jojo?"
   resto: "<em>Sugoi</em>, (31), 46-49."
   entrada: "enter-the-jojos"
+  pdf: "/archivos/enter-the-jojos.pdf"
   portada: "/portadas/sugoi-31.jpg"
   alt: "Portada de Sugoi, número 31"
   publicacion: "Sugoi"
@@ -158,6 +167,7 @@
   titulo: "«Bajo el agua negra» de Mariana Enríquez: memoria, desapariciones forzadas y terror lovecraftiano en Argentina."
   resto: "<em>Espinela</em>, (9), 52-59."
   entrada: "bajo-el-agua-negra-de-mariana-enriquez"
+  pdf: "/archivos/bajo-el-agua-negra-de-mariana-enriquez.pdf"
   portada: "/portadas/espinela-9.jpg"
   alt: "Portada de Espinela, número 9"
   proporcion: 0.706
@@ -175,6 +185,7 @@
   titulo: "El búho que acariciaba la penumbra: apuntes sobre <em>Ave de la noche</em> de Pilar Dughi."
   resto: "<em>Red Literaria Peruana</em>."
   entrada: "el-buho-que-acariciaba-la-penumbra"
+  pdf: "/archivos/el-buho-que-acariciaba-la-penumbra.pdf"
   portada: "https://redlitperu.wordpress.com/wp-content/uploads/2021/05/cropped-logo-fondo-blanco-redlit.png?w=270"
   alt: "Logotipo de la Red Literaria Peruana"
   logo: true
@@ -192,6 +203,7 @@
   titulo: "[Reseña del libro <em>La violencia del tiempo</em>, por M. Gutiérrez]."
   resto: "<em>Guaraguao</em>, <em>29</em>(80), 241-244."
   entrada: "resena-la-violencia-del-tiempo-miguel-gutierrez"
+  pdf: "/archivos/resena-la-violencia-del-tiempo-miguel-gutierrez.pdf"
   portada: "/portadas/guaraguao-80.jpg"
   alt: "Portada de Guaraguao, número 80"
   publicacion: "Guaraguao"
@@ -208,6 +220,7 @@
   titulo: "El mundo sin Xóchitl."
   resto: "<em>Círculo de Lectores</em>, (16), 8."
   entrada: "el-mundo-sin-xochitl"
+  pdf: "/archivos/el-mundo-sin-xochitl.pdf"
   portada: "https://attachments.academia-assets.com/134653387/thumbnails/1.jpg"
   alt: "Portada de Círculo de Lectores, número 16"
   publicacion: "Círculo de Lectores"
@@ -226,6 +239,7 @@
   titulo: "En el jardín de lirios: entre la confidencia y la diversificación del ensayo peruano."
   resto: "<em>Crónicas de la Diversidad</em>, (11), 48-49."
   entrada: "en-el-jardin-de-lirios"
+  pdf: "/archivos/en-el-jardin-de-lirios.pdf"
   portada: "https://attachments.academia-assets.com/134653482/thumbnails/1.jpg"
   alt: "Portada de Crónicas de la Diversidad, número 11"
   publicacion: "Crónicas de la Diversidad"
