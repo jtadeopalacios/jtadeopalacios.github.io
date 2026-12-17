@@ -259,9 +259,9 @@ blockquote footer { font: 650 17px/1.3 var(--titulo); }
 .investigacion { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(36px, 6vw, 88px); }
 .recientes { margin: 14px 0 16px; }
 .recientes li { border-bottom: 1px solid var(--linea); }
-.recientes a { display: block; padding: 17px 0; color: var(--tinta); text-decoration: none; }
+.recientes a.rec-titulo { display: block; padding: 17px 0 8px; color: var(--tinta); text-decoration: none; }
 .recientes b { display: block; font-size: 20px; font-weight: 560; line-height: 1.36; }
-.recientes a:hover b { color: var(--enlace); text-decoration: underline; text-decoration-thickness: 1px; }
+.recientes a.rec-titulo:hover b { color: var(--enlace); text-decoration: underline; text-decoration-thickness: 1px; }
 .recientes span { display: block; margin-top: 4px; color: var(--tinta-2); font: 450 15px/1.4 var(--titulo); }
 .temas { align-self: start; padding: clamp(24px, 3vw, 38px); border-top: 4px solid var(--vino); background: var(--papel-2); }
 .temas p { margin: 12px 0 20px; }
@@ -646,3 +646,9 @@ html:not(.js) .blog-filtros { display: none; }
 .prosa .abstract-en { margin: -1.2em 0 2em; font-size: 16.5px; line-height: 1.55; color: var(--tinta-2); }
 .prosa .abstract-en summary { cursor: pointer; font-weight: 600; padding: .5em 0; }
 .prosa .abstract-en p { max-width: none; }
+
+/* Botones de «Ensayos recientes» (inicio) */
+.recientes .rec-botones { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 18px; }
+.recientes a.boton-ref { display: inline-block; padding: 9px 16px; border: 1px solid var(--enlace); border-radius: 999px; background: var(--enlace); color: #fff; font: 600 15px/1.2 var(--titulo); text-decoration: none; }
+.recientes a.boton-ref.linea { background: transparent; color: var(--enlace); }
+.recientes a.boton-ref:hover, .recientes a.boton-ref:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
