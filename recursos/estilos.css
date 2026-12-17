@@ -654,3 +654,6 @@ html:not(.js) .blog-filtros { display: none; }
 .recientes a.boton-ref:hover, .recientes a.boton-ref:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
 
 .podcasts iframe.video { aspect-ratio: 16 / 9; height: auto; }
+
+.audiolibro { padding-top: 8px; padding-bottom: clamp(40px, 6vw, 72px); }
+.audiolibro h2 { margin: 6px 0 10px; }
