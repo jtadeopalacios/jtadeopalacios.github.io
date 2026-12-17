@@ -1,0 +1,42 @@
+# MENÚ DEL SITIO
+# La misma lista alimenta la barra superior, el menú del celular, las pestañas de las páginas con submenú y el pie.
+# Para agregar una opción, copia un bloque. Las que llevan «enlaces» se abren como submenú.
+
+- titulo: "Inicio"
+  url: "/"
+
+- titulo: "Biografía"
+  url: "/biografia/"
+
+- titulo: "Trayectoria"
+  enlaces:
+    - titulo: "Formación"
+      url: "/formacion/"
+    - titulo: "Docencia"
+      url: "/docencia/"
+    - titulo: "Ponencias"
+      url: "/ponencias/"
+    - titulo: "Premios y distinciones"
+      url: "/premios/"
+
+- titulo: "Obra"
+  enlaces:
+    - titulo: "Obra de ficción"
+      url: "/obra/"
+    - titulo: "Ensayos publicados"
+      url: "/ensayos/"
+
+- titulo: "Podcasts"
+  url: "/podcasts/"
+
+- titulo: "Blog"
+  url: "/blog/"
+
+- titulo: "Actividades"
+  url: "/actividades/"
+
+- titulo: "Galería"
+  url: "/galeria/"
+
+- titulo: "Contacto"
+  url: "/contacto/"

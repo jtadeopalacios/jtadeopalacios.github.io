@@ -1,0 +1,185 @@
+# OBRA DE FICCIÓN (página /obra/ y estante de la portada)
+# Copia un bloque completo, pégalo donde quieras que aparezca y cambia los datos. El orden de esta lista es el orden del sitio.
+# Campos:
+#   grupo:      "cuentos", "manga", "ediciones" o "traducciones" (decide en qué filtro aparece)
+#   tipo:       texto que se lee junto al año, por ejemplo "Antología"
+#   anio:       año entre comillas
+#   titulo:     título de la obra
+#   relato:     true si el título es de un relato y va entre comillas, sin cursiva (opcional)
+#   detalle:    una o dos líneas
+#   editorial:  sello editorial
+#   portada:    una ruta como "/portadas/archivo.jpg" o una dirección web
+#   proporcion: ancho dividido entre alto de la portada, por ejemplo 0.667 (opcional)
+#   recorte:    márgenes vacíos de la imagen: izquierda, derecha, arriba, abajo (opcional)
+#   url:        página que se abre al pulsar la portada
+#   enlaces:    enlaces que acompañan la ficha
+#   temas:      autores o temas; alimentan el buscador del sitio (opcional)
+
+- grupo: "cuentos"
+  tipo: "Libro de cuentos"
+  anio: "2021"
+  titulo: "Mañana nunca llega"
+  detalle: "Pesopluma."
+  editorial: "Pesopluma"
+  portada: "/portadas/manana-nunca-llega.jpg"
+  alt: "Portada de Mañana nunca llega"
+  proporcion: 0.628
+  url: "/obra/manana-nunca-llega/"
+  enlaces:
+    - texto: "Lo que dicen del libro"
+      url: "/obra/manana-nunca-llega/"
+    - texto: "Pesopluma"
+      url: "https://pesopluma.net/tienda/manana-nunca-llega/"
+    - texto: "Buscalibre"
+      url: "https://www.buscalibre.pe/libro-manana-nunca-llega/9786124416286/p/54377122"
+    - texto: "Goodreads"
+      url: "https://www.goodreads.com/book/show/59654356-ma-ana-nunca-llega"
+
+- grupo: "cuentos"
+  tipo: "Antología"
+  anio: "2026"
+  titulo: "Antología del cuento peruano"
+  detalle: "Relato «Un par de cuencas vacías» (pp. 166-173). Volumen de F. Ampuero et al. SB editorial."
+  editorial: "SB editorial"
+  portada: "https://acdn-us.mitiendanube.com/stores/006/658/448/products/02d54510-6f8c-46b4-ba38-3dd99710f1ca-abfd3a8ecef2d5a32a17764548410324-640-0.webp"
+  alt: "Portada de Antología del cuento peruano"
+  proporcion: 0.69
+  url: "/obra/antologia-del-cuento-peruano/"
+  enlaces:
+    - texto: "Ver la presentación"
+      url: "/obra/antologia-del-cuento-peruano/"
+    - texto: "SB editorial"
+      url: "https://www.editorialsb.com/es/productos/antologia-del-cuento-peruano"
+
+- grupo: "manga"
+  tipo: "Manga inédito"
+  anio: "2025"
+  titulo: "El hipocampo de oro"
+  detalle: 'Adaptación al manga del relato de Abraham Valdelomar, junto con el ilustrador <a href="https://linktr.ee/spalaciosart">Sergio Palacios</a>. Finalista del 7.° Concurso Nacional de Narrativa Gráfica.'
+  editorial: "Manga inédito"
+  portada: "/portadas/el-hipocampo-de-oro.jpg"
+  alt: "Portada del manga El hipocampo de oro"
+  proporcion: 0.714
+  url: "/obra/el-hipocampo-de-oro/"
+  enlaces:
+    - texto: "Ver el video del premio"
+      url: "/obra/el-hipocampo-de-oro/"
+  temas:
+    - "Abraham Valdelomar"
+    - "Manga y anime"
+    - "Sergio Palacios"
+
+- grupo: "ediciones"
+  tipo: "Edición crítica"
+  anio: "2025"
+  titulo: "La destrucción del reino"
+  detalle: "Miguel Gutiérrez. Edición crítica, anotaciones y epílogo. Pesopluma."
+  editorial: "Pesopluma"
+  portada: "https://i0.wp.com/pesopluma.net/web007/wp-content/uploads/la-destruccion-del-reino-miguel-gutierrez-pesopluma.png?fit=340%2C435&ssl=1"
+  alt: "Portada de La destrucción del reino"
+  proporcion: 0.706
+  recorte: "0.116, 0.098, 0.098, 0.033"
+  url: "https://www.buscalibre.pe/libro-la-destruccion-del-reino/9786124416569/p/64584271"
+  enlaces:
+    - texto: "Pesopluma"
+      url: "https://pesopluma.net/tienda/la-destruccion-del-reino/"
+    - texto: "Buscalibre"
+      url: "https://www.buscalibre.pe/libro-la-destruccion-del-reino/9786124416569/p/64584271"
+  temas:
+    - "Miguel Gutiérrez"
+
+- grupo: "ediciones"
+  tipo: "Edición crítica"
+  anio: "2024"
+  titulo: "La premeditación y el azar"
+  detalle: "Pilar Dughi. Edición crítica, anotaciones y prólogo. Pesopluma."
+  editorial: "Pesopluma"
+  portada: "https://i0.wp.com/pesopluma.net/web007/wp-content/uploads/la-premeditacion-y-el-azar-pilar-dughi.png?fit=340%2C435&ssl=1"
+  alt: "Portada de La premeditación y el azar"
+  proporcion: 0.654
+  recorte: "0.137, 0.125, 0.081, 0.037"
+  url: "https://www.buscalibre.pe/libro-la-premeditacion-y-el-azar/9786124416538/p/63357424"
+  enlaces:
+    - texto: "Pesopluma"
+      url: "https://pesopluma.net/tienda/la-premeditacion-y-el-azar/"
+    - texto: "Buscalibre"
+      url: "https://www.buscalibre.pe/libro-la-premeditacion-y-el-azar/9786124416538/p/63357424"
+    - texto: "Goodreads"
+      url: "https://www.goodreads.com/book/show/208499820-la-premeditaci-n-y-el-azar"
+  temas:
+    - "Pilar Dughi"
+
+- grupo: "cuentos"
+  tipo: "Antología"
+  anio: "2023"
+  titulo: "El tiempo es nuestro. Cuentos peruanos post-2000"
+  detalle: "Relato «Un par de cuencas vacías» (pp. 259-270). Ed. V. Ruiz Velazco. Seix Barral."
+  editorial: "Seix Barral"
+  portada: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1684613657i/157878723.jpg"
+  alt: "Portada de El tiempo es nuestro"
+  proporcion: 0.578
+  url: "https://www.planetadelibros.com.pe/libro-el-tiempo-es-nuestro/341760"
+  enlaces:
+    - texto: "Planeta"
+      url: "https://www.planetadelibros.com.pe/libro-el-tiempo-es-nuestro/341760"
+    - texto: "Goodreads"
+      url: "https://www.goodreads.com/book/show/157878723-el-tiempo-es-nuestro-cuentos-peruanos-post-2000"
+
+- grupo: "manga"
+  tipo: "Manga digital"
+  anio: "2023"
+  titulo: "La espera"
+  detalle: 'Guion, adaptación del cuento «Horizonte de eventos». Ilustración de <a href="https://linktr.ee/spalaciosart">Sergio Palacios</a>. MANGA Plus Creators by SHUEISHA.'
+  editorial: "MANGA Plus Creators"
+  portada: "https://assets.mangaplus-creators.jp/u/title/vm2303211424546800009732193/thumb_74425423.jpg?h=am_vrIlJSaw0OaSRJGw_kQ"
+  alt: "Portada del manga La espera"
+  url: "https://mangaplus-creators.jp/episodes/6c2303211424546840009732193"
+  enlaces:
+    - texto: "Leer el manga"
+      url: "https://mangaplus-creators.jp/episodes/6c2303211424546840009732193"
+  temas:
+    - "Manga y anime"
+    - "Sergio Palacios"
+
+- grupo: "cuentos"
+  tipo: "Antología"
+  anio: "2023"
+  titulo: "Nuestros relatos"
+  detalle: "Relato «El legado» (pp. 10-13), obra ganadora de la primera convocatoria del concurso nacional del Proyecto Especial Bicentenario. Ed. J. Vargas. Ministerio de Cultura del Perú."
+  editorial: "Ministerio de Cultura"
+  portada: "/portadas/nuestros-relatos.jpg"
+  alt: "Portada de Nuestros relatos"
+  proporcion: 0.991
+  url: "https://www.urp.edu.pe/pdf/id/30529/n/nuestros-relatos-libro.pdf"
+  enlaces:
+    - texto: "PDF"
+      url: "https://www.urp.edu.pe/pdf/id/30529/n/nuestros-relatos-libro.pdf"
+
+- grupo: "traducciones"
+  tipo: "Relato traducido"
+  anio: "2023"
+  titulo: "«Not Long Until Dawn»"
+  relato: true
+  detalle: "Traducción al inglés de Susan Ayres del relato «No tarda en amanecer» (pp. 101-117). <em>The South Carolina Review</em>, <em>55</em>(2). Clemson University."
+  editorial: "Vol. 55.2"
+  portada: "https://blogs.clemson.edu/southcarolinareview/files/2023/04/55.2-cover-w-logo-2.jpg"
+  alt: "Portada de The South Carolina Review, volumen 55.2"
+  proporcion: 0.798
+  url: "https://blogs.clemson.edu/southcarolinareview/2023/05/"
+  enlaces:
+    - texto: "The South Carolina Review"
+      url: "https://blogs.clemson.edu/southcarolinareview/2023/05/"
+
+- grupo: "cuentos"
+  tipo: "Antología"
+  anio: "2020"
+  titulo: "Narrar desde la nueva vida"
+  detalle: "Relato «Horizonte de eventos» (pp. 15-16). Muestra de cuentos del taller de Escritura Creativa. Ed. R. Sumalavia. Petroperú."
+  editorial: "Petroperú"
+  portada: "/portadas/narrar-desde-la-nueva-vida.jpg"
+  alt: "Portada de Narrar desde la nueva vida"
+  proporcion: 0.706
+  url: "https://cultura.petroperu.com.pe/wp-content/uploads/2020/12/Narrar-desde-la-nueva-vida.pdf"
+  enlaces:
+    - texto: "PDF"
+      url: "https://cultura.petroperu.com.pe/wp-content/uploads/2020/12/Narrar-desde-la-nueva-vida.pdf"

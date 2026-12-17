@@ -1,0 +1,18 @@
+# PODCASTS Y AUDIORRELATOS (página /podcasts/)
+# Copia un bloque completo, pégalo arriba de todos y cambia los datos.
+#   spotify: lo que sigue a open.spotify.com/ en el enlace, por ejemplo "show/..." o "episode/..."
+
+- tipo: "Podcast. Posgrado en Literatura Hispanoamericana PUCP"
+  titulo: "<em>Tramas abiertas</em>"
+  detalle: "Podcast del Doctorado en Literatura Hispanoamericana de la PUCP. Un espacio para conversar sobre literatura, autores, obras e ideas."
+  spotify: "show/033VI43IHi81YE3NdWM6rA"
+
+- tipo: "Audiorrelato. Proyecto Audiorrelatos PUCP, 2023"
+  titulo: "«Un par de cuencas vacías»"
+  detalle: "Lectura en mi voz del cuento incluido en <em>Mañana nunca llega</em> (Pesopluma, 2021)."
+  spotify: "episode/3EnzqBH3a7KVsYU6kE84xs"
+
+- tipo: "Podcast. Proyecto Machete, 2021"
+  titulo: "Diálogo con Katya Adaui"
+  detalle: "Episodio 2: «<em>Geografía de la oscuridad</em>, una cartografía de luminosas heridas». Conversación sobre el libro de cuentos de Katya Adaui (Páginas de Espuma, 2021)."
+  spotify: "episode/79hS9XnutzBQQgrpEQHa8c"
