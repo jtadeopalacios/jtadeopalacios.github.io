@@ -17,6 +17,9 @@
   anio: "2026"
   titulo: "La retórica de las lágrimas en «Ccata Hueqque» de Clorinda Matto de Turner."
   resto: "<em>Espinela</em>, (14), 50-57."
+  portada: "/portadas/espinela-14.jpg"
+  alt: "Portada de Espinela, número 14"
+  proporcion: 0.706
   publicacion: "Espinela"
   numero: "Núm. 14 · 2026"
   enlace: "https://revistas.pucp.edu.pe/index.php/espinela/article/view/35647"
@@ -82,8 +85,9 @@
   anio: "2025"
   titulo: "El ahayu-watan, la muerte germinal y el retorno del hijo difunto en el poema «Epopeya del qe buelbe» de Gamaliel Churata."
   resto: "<em>Espinela</em>, (13), 46-53."
-  portada: "https://revistas.pucp.edu.pe/public/journals/70/cover_issue_2026_es_ES.png"
+  portada: "/portadas/espinela-13.jpg"
   alt: "Portada de Espinela, número 13"
+  proporcion: 0.706
   publicacion: "Espinela"
   numero: "Núm. 13 · 2025"
   enlace: "https://revistas.pucp.edu.pe/index.php/espinela/es/issue/view/2026"
@@ -113,8 +117,9 @@
   anio: "2022"
   titulo: "Cuerpo atormentado y necropolítica en <em>Purgatorio</em> (1979) de Raúl Zurita."
   resto: "<em>Espinela</em>, (10), 60-68."
-  portada: "https://revistas.pucp.edu.pe/public/journals/70/cover_issue_1836_es_ES.jpg"
+  portada: "/portadas/espinela-10.jpg"
   alt: "Portada de Espinela, número 10"
+  proporcion: 0.706
   publicacion: "Espinela"
   numero: "Núm. 10 · 2022"
   enlace: "https://revistas.pucp.edu.pe/index.php/espinela/es/issue/view/1836"
@@ -143,8 +148,9 @@
   anio: "2021"
   titulo: "«Bajo el agua negra» de Mariana Enríquez: memoria, desapariciones forzadas y terror lovecraftiano en Argentina."
   resto: "<em>Espinela</em>, (9), 52-59."
-  portada: "https://revistas.pucp.edu.pe/public/journals/70/cover_issue_1783_es_ES.jpg"
+  portada: "/portadas/espinela-9.jpg"
   alt: "Portada de Espinela, número 9"
+  proporcion: 0.706
   publicacion: "Espinela"
   numero: "Núm. 9 · 2021"
   enlace: "https://revistas.pucp.edu.pe/index.php/espinela/es/issue/view/1783"
