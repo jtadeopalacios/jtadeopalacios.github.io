@@ -41,6 +41,12 @@ el de los epígrafes, las dedicatorias, la portada, la propia estructura poemát
 
 Esta estructura se hace evidente desde los versos que preceden, de inmediato, a la fotografía de la mejilla furiosamente hurgada con un tizón al rojo vivo, versos que evidencian las marcas del desastre en la vida personal y comunitaria del sujeto y que son posibles de percibirse como muestras de una conducta que es tachada por los demás como patológica: Mis amigos creen [que estoy muy mala porque quemé mi [mejilla (Zurita 1979: 5).
 
+
+<figure class="fig fig-vert">
+<img src="/ilustraciones/zurita-retrato.jpg" alt="Raúl Zurita" loading="lazy">
+<figcaption>Raúl Zurita.</figcaption>
+</figure>
+
 ¿Quién puede violentarse a sí mismo para encontrar una respuesta? ¿Pueden los demás juzgar la autodestrucción como una acción racional? ¿Cabe la mención de una especie de certeza que se repite sobre la belleza de la vida, incluso dentro de las circunstancias políticas y sociales del Chile de la dictadura, cuando todo lo que queda es la imposibilidad de lidiar con el sufrimiento interno sin herir el cuerpo propio en el intento?
 
 Al respecto, Elizabeth Jelin sostiene que “las memorias personales de la tortura y la cárcel están fuertemente marcadas por la centralidad del cuerpo” (2012: 140). Al mismo tiempo, afirma que existe una paradoja que inevitablemente causa un shock, “una alteridad” en el individuo cuando, en un intento de incorporar sus memorias de tortura y represión (en este caso, testimonios públicos sobre la violencia política en el marco de la dictadura), se ve afectado o incluso “renunciado” de la propia noción de privacidad, puesto que su experiencia nociva deja de ser solo suya y se convierte en parte de la memoria social, de alguna forma, en la memoria de los otros (2012: 140-141).
@@ -75,9 +81,21 @@ Chile es también la propia mejilla de Zurita, (auto)violentada como mecanismo c
 
 En suma: El poeta es Chile, el espacio cartografiado/paisaje de la gran desgracia acontecida. El poeta es todos los torturados y los que comparten experiencias de arbitraria violencia. El poeta es todos y todas las que han sentido el rigor del castigo desalmado sobre su carne. El poeta es todos y todas las que atentan contra su integridad tras no poder soportar el dolor del pasado. El poeta es él mismo y es ninguno; es él y es también el otro. Es cualquiera.
 
+<figure class="fig fig-vert">
+<img src="/ilustraciones/zurita-purgatorio.jpg" alt="Portada de Purgatorio" loading="lazy">
+<figcaption>Portada de <em>Purgatorio</em>.</figcaption>
+</figure>
+
 ## 2. Necropolítica: trauma nacional y cuerpos destruidos
 
 Partiendo de la noción de biopoder foucaultiano y de los planteamientos de Agamben, Mbembe acuña la noción de necropolítca como:
+
+<figure class="fig ">
+<img src="/ilustraciones/chile-tortura-protesta.jpg" alt="Manifestación contra la tortura en Chile" loading="lazy">
+<img src="/ilustraciones/chile-dictadura-detenidos.jpg" alt="Detenidos durante la dictadura chilena" loading="lazy">
+<figcaption>La dictadura en Chile entre 1973 y 1990 dejó miles de personas desaparecidas y torturadas. Raúl Zurita fue uno de aquellos torturados.</figcaption>
+</figure>
+
 
 > La expresión última de la soberanía reside ampliamente en el poder y la capacidad de decidir quién puede vivir y quién debe morir. Hacer morir o dejar vivir constituye, por tanto, los límites de la soberanía, sus principales atributos. La soberanía consiste en ejercer un control sobre
 

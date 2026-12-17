@@ -45,6 +45,12 @@ En ese sentido, las tradiciones de Matto pueden leerse como una apuesta y respue
 
 ## 2. “Ccata hueqque”: lágrimas de resistencia
 
+
+<figure class="fig fig-vert">
+<img src="/ilustraciones/matto-retrato.jpg" alt="Clorinda Matto de Turner" loading="lazy">
+<figcaption>Clorinda Matto de Turner.</figcaption>
+</figure>
+
 Aparecida en 1885 en las páginas del diario arequipeño *La Bolsa*, “Ccata Hueqque” explica el origen topológico de la cueva homónima ubicada en Tinta, distrito cusqueño en el que residió por varios años el matrimonio Turner-Matto. Esta tradición se compone de cuatro secciones en las que, desde un narrador heterodiegético y a partir de una narración no focalizada, Matto introduce al lector en una historia trágica, refrendada por fuentes que va mencionando para dotar al relato de respaldo histórico y verosimilitud.
 
 En la primera sección se presenta el marco referencial y las circunstancias que dan origen al texto. Para ello, se recurre a la validación y conformidad histórica que Matto obtiene de la lectura de los tratados historiográficos de Quintana, Herrera y Mendoza. Así, la tradición refiere cómo el inca Atahualpa fue tomado como rehén por las huestes de Francisco Pizarro en Cajamarca y se alude al pacto del rescate por medio del cual el inca ofrece un cuarto lleno de metales preciosos hasta donde alcanzara su mano extendida a cambio de su libertad. Enseguida, se dan cuenta de los pormenores que se sucedieron en el acopio de los caudales (Matto, 1886, p. 57-58).
@@ -78,6 +84,13 @@ La subversión de esta retórica se consuma en la tradición materia de análisi
 > Uno de los indios soltando con ira la pesada carga, exclamó: ¡Ccata-hueqqe! Exclamación inimitable, profunda, capaz de partir el alma de un descreído. Poema de dolor encerrado por un alma que se sacude al impulso de una pena sin nombre y estalla en lloro (Matto, 1886, p. 58).
 
 La expresión *ccata hueqque*, apunta Matto (1886), significa “lagrima turbia, lágrima amargada por la desgracia sin remedio, a la vez que encierra una maldición lanzada con la furia del averno contra quien la provoca” (p. 59). Al pronunciarla, los indígenas ejercen una agencia que les había sido vedada y asumen como propósito oponerse conscientemente al invasor magnicida. La lengua quechua se torna en lengua afectiva de duelo, pero también de resistencia.
+
+<figure class="fig fig-par">
+<img src="/ilustraciones/matto-tradiciones-1.jpg" alt="Portada de Tradiciones cuzqueñas. Leyendas, biografías y hojas sueltas" loading="lazy">
+<img src="/ilustraciones/matto-tradiciones-2.jpg" alt="Portada de Tradiciones cuzqueñas. Crónicas, hojas sueltas" loading="lazy">
+<figcaption>Portada de <em>Tradiciones cuzqueñas. Leyendas, biografías y hojas sueltas</em>. · Portada de <em>Tradiciones cuzqueñas. Crónicas, hojas sueltas</em>.</figcaption>
+</figure>
+
 
 Esta propuesta de resistencia indígena contempla dos frentes. El primero es el juramento de librar “la guerra sin cuartel a los victimarios del Monarca”. El segundo, de impronta legendaria y hasta heroica, es precisamente la más interesante y consiste en que la caravana de indios cave “mil subterráneos inaccesibles a la planta del europeo” para ocultar por siempre las riquezas destinadas al rescate del inca asesinado. Por lo que, sin dejar de clamar el grito de “¡Ccata-hueqqe!”, los veinte indígenas de la caravana horadaron las montañas con las manos desnudas, día y noche, golpe a golpe, impulsados por una cólera que les dota de una fuerza sobrehumana (Matto, 1886, p. 59).
 

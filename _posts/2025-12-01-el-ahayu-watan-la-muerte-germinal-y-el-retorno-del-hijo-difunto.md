@@ -27,6 +27,12 @@ Por supuesto, es válido apuntar que tamaña propuesta estético-política const
 
 Una muestra de lo señalado la conforma el proyecto editorial del *Boletín Titikaka*, que, entre los años 1926 y 1930, y bajo la dirección de sus fundadores, los poetas de Orkopata y hermanos Gamaliel Churata y Alejandro Peralta, se erigió como un espacio que “abrió el debate sobre lo indígena en cultura y literatura” (Usandizaga, 2012, p. 38). Y que, en consecuencia, desde la región sur del Perú, permitió que se tendieran diversas redes de articulación regional que llegó a contar con la contribución de autores peruanos de la talla de Magda Portal, Luis E. Valcárcel y José Carlos Mariátegui (impulsor de la revista *Amauta* de quien *Titikaka* toma también su inspiración), e inclusive con la de autores internacionales como Jorge Luis Borges, Pablo Neruda o Xavier Villaurrutia. (Usandizaga, 2012, p. 38).
 
+<figure class="fig fig-vert">
+<img src="/ilustraciones/churata-foto-familiar.jpg" alt="Gamaliel Churata en una foto familiar" loading="lazy">
+<figcaption>Gamaliel Churata en una foto familiar.</figcaption>
+</figure>
+
+
 Dicho fenómeno de publicaciones periódicas amplió el rango de influencia churatiano al integrar diversos nodos culturales, yendo principalmente desde Puno a Cusco y Arequipa, pero incorporando orgánicamente en el tinglado a Trujillo, Lima, La Paz, Buenos Aires y demás naciones del continente latinoamericano y europeo. Ello gracias al aprovechamiento de las múltiples conexiones trazadas a partir del intercambio recurrente de material bibliográfico con otras publicaciones del continente y, en buena cuenta, gracias a la intermediación de intelectuales y figuras políticas rutilantes de la escena político-intelectual como Mariátegui e incluso Haya de la Torre. Por lo que, en la práctica, la dación de este fenómeno cultural y de alcance tanto político como estético implicaba que:
 
 > la vanguardia peruana en particular y la vanguardia latinoamericana en general rompieron las barreras de los géneros literarios, disolvieron las dicotomías cosmopolitismo/nacionalismo, vanguardismo/nativismo, arte/política, y creó un archipiélago en Latinoamérica y Europa habitado por latinoamericanos vanguardistas (Zevallos, 2020, p. 54).
@@ -34,6 +40,13 @@ Dicho fenómeno de publicaciones periódicas amplió el rango de influencia chur
 ## 2. Ahayu-watan y muerte germinal en el poema “Epopeya del qe buelbe”
 
 En 2013, Mauro Mamani elaboró una *suma poética* que, por primera vez, presentaba al gran público una reunión de la poesía que Gamaliel Churata había publicado en revistas y antologías de Perú y Bolivia entre los años 1915 y 1959. La compilación tomó el nombre de *Ahayu-watan*, voz aymara que puede traducirse como “el alma amarra” y pretendía renovar el interés por una dimensión específica (y un tanto desatendida) de la escritura de Churata: la lírica.
+
+<figure class="fig fig-par">
+<img src="/ilustraciones/churata-el-pez-de-oro.jpg" alt="Portada de El pez de oro" loading="lazy">
+<img src="/ilustraciones/churata-ahayu-watan.jpg" alt="Portada de Ahayu-Watan" loading="lazy">
+<figcaption>Portada de <em>El pez de oro</em>. · Portada de <em>Ahayu-Watan. Suma poética de Gamaliel Churata</em>.</figcaption>
+</figure>
+
 
 A decir del compilador, una de las razones principales para concretar esta empresa respondía a que, durante los últimos años, la crítica y la academia se habían volcado con un interés casi exclusivo al enorme proyecto heterogéneo que significó *El pez de oro* (1957)[^5], el cual también incluía muestras de poesía que resultaban, en términos materiales, más accesibles que la ubicación fragmentaria y dispersa del resto de la producción lírica churatiana, lo que acabó eclipsándola (Mamani, 2013, pp. 15-20).
 
