@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  CABECERA DE TODAS LAS PÁGINAS: lo que leen Google y las redes sociales.
+  El título y la descripción de cada página se escriben en su archivo de la carpeta «secciones».
+-->
+{% assign sec = page.seccion | default: "inicio" %}{% if page.collection == "posts" %}{% assign sec = "entrada" %}{% endif %}
+{% assign url_abs = site.url | append: page.url %}
+{% assign nav = page.nav | default: page.url %}{% if sec == "entrada" %}{% assign nav = "/blog/" %}{% endif %}
+{% if page.titulo_seo %}{% assign titulo = page.titulo_seo %}{% else %}{% assign titulo = page.title | append: " | Tadeo Palacios" %}{% endif %}
+{% assign descripcion = page.description | default: page.resumen | default: page.excerpt | strip_html | strip_newlines | truncate: 200 %}
+{% assign imagen = page.imagen | default: "/foto.jpg" %}{% if imagen == "" %}{% assign imagen = "/foto.jpg" %}{% endif %}
+{% assign imagen_ini = imagen | slice: 0, 4 %}{% if imagen_ini != "http" %}{% assign imagen = site.url | append: imagen %}{% endif %}
+<title>{{ titulo | escape }}</title>
+<meta name="description" content="{{ descripcion | escape }}">
+<meta name="author" content="Jesús Tadeo Palacios Valverde">
+{% if sec == "404" %}<meta name="robots" content="noindex, follow">{% else %}<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="{{ url_abs }}">{% endif %}
+<!-- Verificación de Google Search Console: escribe el código en _config.yml, en una línea «google_verificacion: "código"» -->
+{% if site.google_verificacion %}<meta name="google-site-verification" content="{{ site.google_verificacion }}">{% endif %}
+<meta property="og:site_name" content="Tadeo Palacios">
+<meta property="og:title" content="{{ titulo | escape }}">
+<meta property="og:description" content="{{ descripcion | escape }}">
+<meta property="og:type" content="{% if sec == "entrada" %}article{% elsif sec == "inicio" or sec == "biodata" %}profile{% elsif page.tipo == "libro" %}book{% else %}website{% endif %}">
+<meta property="og:locale" content="es_PE">
+<meta property="og:url" content="{{ url_abs }}">
+<meta property="og:image" content="{{ imagen }}">
+{% assign imagen_alt = page.imagen_alt | default: "Retrato de Tadeo Palacios" %}{% if sec == "entrada" and page.imagen %}{% assign imagen_alt = page.title %}{% endif %}
+<meta property="og:image:alt" content="{{ imagen_alt | escape }}">
+{% if sec == "entrada" %}<meta property="article:published_time" content="{{ page.date | date: "%Y-%m-%d" }}">
+<meta property="article:author" content="Tadeo Palacios">
+{% endif %}<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ titulo | escape }}">
+<meta name="twitter:description" content="{{ descripcion | escape }}">
+<meta name="twitter:image" content="{{ imagen }}">
+<!-- Datos estructurados para Google: quién eres, dónde trabajas, tus perfiles, tus libros y qué es cada página -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#sitio",
+      "url": "{{ site.url }}/",
+      "name": "Tadeo Palacios",
+      "alternateName": ["Jesús Tadeo Palacios Valverde", "Tadeo Palacios Valverde"],
+      "description": "Sitio oficial del escritor e investigador peruano Tadeo Palacios.",
+      "inLanguage": "es",
+      "publisher": { "@id": "{{ site.url }}/#persona" }
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ site.url }}/#persona",
+      "name": "Tadeo Palacios",
+      "alternateName": ["Jesús Tadeo Palacios Valverde", "Tadeo Palacios Valverde"],
+      "givenName": "Jesús Tadeo",
+      "familyName": "Palacios Valverde",
+      "description": "Escritor, investigador y docente peruano. Candidato a doctor en Literatura Hispanoamericana por la Pontificia Universidad Católica del Perú y autor del libro de cuentos Mañana nunca llega (Pesopluma, 2021).",
+      "url": "{{ site.url }}/",
+      "mainEntityOfPage": "{{ site.url }}/biografia/",
+      "image": "{{ site.url }}/foto.jpg",
+      "birthDate": "1994",
+      "birthPlace": { "@type": "Place", "name": "Piura, Perú" },
+      "nationality": { "@type": "Country", "name": "Perú" },
+      "jobTitle": ["Escritor", "Docente", "Investigador", "Editor", "Abogado"],
+      "worksFor": { "@type": "CollegeOrUniversity", "name": "Pontificia Universidad Católica del Perú", "url": "https://www.pucp.edu.pe/" },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "Pontificia Universidad Católica del Perú", "url": "https://www.pucp.edu.pe/" },
+        { "@type": "CollegeOrUniversity", "name": "Universidad Nacional de Piura" }
+      ],
+      "knowsAbout": ["Literatura hispanoamericana", "Narrativa peruana", "Memoria y violencia política", "Estudios de género", "Cultura popular japonesa", "Manga y anime", "Edición crítica"],
+      "award": [
+        "Finalista del 7.° Concurso Nacional de Narrativa Gráfica (2025)",
+        "Beca Doctoral PUCP 2025",
+        "Ganador del Concurso Nacional de Cuento «Nuestros Relatos» (2020)",
+        "Ganador del Concurso «Duelo de Escritura Espontánea» (Alianza Francesa, 2019)",
+        "Ganador del Certamen Nacional de Cuento Jurídico «La Justicia» (Universidad del Pacífico, 2017)"
+      ],
+      "sameAs": [
+        "https://orcid.org/0000-0003-1207-0770",
+        "https://scholar.google.com/citations?user=0ieccrkAAAAJ",
+        "https://www.linkedin.com/in/tadeopalacios/",
+        "https://www.instagram.com/sonambulario/",
+        "https://linktr.ee/tadeopalacios"
+      ]
+    },
+{% if sec == "inicio" or sec == "biodata" %}
+    {
+      "@type": "ProfilePage",
+      "@id": "{{ url_abs }}#pagina",
+      "url": "{{ url_abs }}",
+      "name": {{ titulo | jsonify }},
+      "description": {{ descripcion | jsonify }},
+      "inLanguage": "es",
+      "isPartOf": { "@id": "{{ site.url }}/#sitio" },
+      "mainEntity": { "@id": "{{ site.url }}/#persona" }
+    }
+{% elsif sec == "entrada" %}
+    {
+      "@type": "BlogPosting",
+      "@id": "{{ url_abs }}#entrada",
+      "mainEntityOfPage": "{{ url_abs }}",
+      "url": "{{ url_abs }}",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ descripcion | jsonify }},
+      "datePublished": "{{ page.date | date: "%Y-%m-%d" }}",
+      "inLanguage": "es",
+      "image": "{{ imagen }}",
+      "articleSection": {{ page.categoria | default: "Ensayo" | jsonify }},
+      "author": { "@id": "{{ site.url }}/#persona" },
+      "publisher": { "@id": "{{ site.url }}/#persona" },
+      "isPartOf": { "@id": "{{ site.url }}/#sitio" }
+    }
+{% else %}
+    {
+      "@type": "WebPage",
+      "@id": "{{ url_abs }}#pagina",
+      "url": "{{ url_abs }}",
+      "name": {{ titulo | jsonify }},
+      "description": {{ descripcion | jsonify }},
+      "inLanguage": "es",
+      "isPartOf": { "@id": "{{ site.url }}/#sitio" },
+      "about": { "@id": "{{ site.url }}/#persona" }
+    }
+{% endif %}
+{% if sec == "inicio" or sec == "obra" or sec == "manana-nunca-llega" %}
+    ,{
+      "@type": "Book",
+      "@id": "{{ site.url }}/obra/manana-nunca-llega/#libro",
+      "url": "{{ site.url }}/obra/manana-nunca-llega/",
+      "name": "Mañana nunca llega",
+      "author": { "@id": "{{ site.url }}/#persona" },
+      "publisher": { "@type": "Organization", "name": "Pesopluma", "url": "https://pesopluma.net/" },
+      "datePublished": "2021",
+      "isbn": "9786124416286",
+      "genre": "Cuento",
+      "inLanguage": "es",
+      "image": "{{ site.url }}/portadas/manana-nunca-llega.jpg",
+      "sameAs": [
+        "https://www.goodreads.com/book/show/59654356-ma-ana-nunca-llega",
+        "https://pesopluma.net/tienda/manana-nunca-llega/"
+      ]
+    }
+{% endif %}
+{% if sec == "obra" %}
+    ,{
+      "@type": "Book",
+      "name": "La destrucción del reino",
+      "author": { "@type": "Person", "name": "Miguel Gutiérrez" },
+      "editor": { "@id": "{{ site.url }}/#persona" },
+      "publisher": { "@type": "Organization", "name": "Pesopluma", "url": "https://pesopluma.net/" },
+      "datePublished": "2025",
+      "isbn": "9786124416569",
+      "inLanguage": "es",
+      "sameAs": "https://pesopluma.net/tienda/la-destruccion-del-reino/"
+    }
+    ,{
+      "@type": "Book",
+      "name": "La premeditación y el azar",
+      "author": { "@type": "Person", "name": "Pilar Dughi" },
+      "editor": { "@id": "{{ site.url }}/#persona" },
+      "publisher": { "@type": "Organization", "name": "Pesopluma", "url": "https://pesopluma.net/" },
+      "datePublished": "2024",
+      "isbn": "9786124416538",
+      "inLanguage": "es",
+      "sameAs": "https://pesopluma.net/tienda/la-premeditacion-y-el-azar/"
+    }
+{% endif %}
+{% if sec != "inicio" and sec != "404" %}
+    ,{
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "{{ site.url }}/" },
+{% if sec == "entrada" %}
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "{{ site.url }}/blog/" },
+        { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "{{ url_abs }}" }
+{% elsif page.padre %}
+        { "@type": "ListItem", "position": 2, "name": {{ page.padre | jsonify }}, "item": "{{ site.url }}{{ page.padre_url }}" },
+        { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "{{ url_abs }}" }
+{% else %}
+        { "@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": "{{ url_abs }}" }
+{% endif %}
+      ]
+    }
+{% endif %}
+  ]
+}
+</script>
+<script>
+  document.documentElement.classList.add('js');
+  // El tema elegido (claro u oscuro) se aplica antes de pintar la página para evitar parpadeos
+  try { var temaGuardado = localStorage.getItem('theme'); if (temaGuardado) document.documentElement.setAttribute('data-theme', temaGuardado); } catch (e) {}
+{% if sec == "inicio" %}
+  // Los enlaces antiguos (por ejemplo /#obra o /#blog/titulo) llevan a las páginas nuevas
+  (function () {
+    var h = location.hash.slice(1);
+    if (!h) return;
+    try { h = decodeURIComponent(h); } catch (e) {}
+    var mapa = {
+      'biodata': '/biografia/', 'formacion': '/formacion/', 'docencia': '/docencia/', 'ponencias': '/ponencias/',
+      'premios': '/premios/', 'obra': '/obra/', 'manana-nunca-llega': '/obra/manana-nunca-llega/',
+      'antologia-del-cuento-peruano': '/obra/antologia-del-cuento-peruano/', 'el-hipocampo-de-oro': '/obra/el-hipocampo-de-oro/',
+      'publicaciones': '/ensayos/', 'podcasts': '/podcasts/', 'blog': '/blog/', 'actividades': '/actividades/',
+      'galeria': '/galeria/', 'contacto': '/contacto/'
+    };
+    var paneles = { 'f': '/formacion/', 'po': '/ponencias/', 'o': '/obra/', 'p': '/ensayos/', 'b': '/blog/', 'a': '/actividades/', 'g': '/galeria/' };
+    var m = /^(po|f|o|p|b|a|g)-[a-z]+$/.exec(h);
+    var destino = null;
+    if (h.indexOf('blog/etiqueta/') === 0) destino = '/blog/#etiqueta/' + encodeURIComponent(h.slice(14));
+    else if (h.indexOf('blog/') === 0) destino = '/blog/' + encodeURIComponent(h.slice(5).replace(/\/$/, '')) + '/';
+    else if (mapa[h]) destino = mapa[h];
+    else if (m) destino = paneles[m[1]] + '#' + h;
+    if (destino) location.replace(destino);
+  })();
+{% endif %}
+</script>
+<link rel="preload" href="/recursos/fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/recursos/fuentes/andada.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/recursos/estilos.css?v={{ site.time | date: "%s" }}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%237a1728'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='900' font-size='30' fill='%23fff' text-anchor='middle'%3ETP%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#1f1618">
+</head>

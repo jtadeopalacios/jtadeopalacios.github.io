@@ -1,0 +1,20 @@
+<!-- BARRA SUPERIOR: las opciones se editan en _data/menu.yml -->
+<header class="barra">
+  <div class="barra-in">
+    <a class="marca" href="/">Tadeo Palacios</a>
+    <nav class="menu" id="menu" aria-label="Secciones">
+{% for g in site.data.menu %}{% if g.enlaces %}{% assign activo = false %}{% for e in g.enlaces %}{% if e.url == nav %}{% assign activo = true %}{% endif %}{% endfor %}      <div class="grupo">
+        <button class="menu-enlace{% if activo %} activo{% endif %}" type="button" aria-expanded="false" aria-controls="panel-{{ forloop.index }}">{{ g.titulo }}{% include iconos.html icono="flecha" %}</button>
+        <div class="panel" id="panel-{{ forloop.index }}">
+{% for e in g.enlaces %}          <a class="menu-enlace{% if e.url == nav %} activo{% endif %}" href="{{ e.url }}"{% if e.url == nav %} aria-current="{% if page.url == e.url %}page{% else %}true{% endif %}"{% endif %}>{{ e.titulo }}</a>
+{% endfor %}        </div>
+      </div>
+{% else %}      <a class="menu-enlace{% if g.url == nav %} activo{% endif %}" href="{{ g.url }}"{% if g.url == nav %} aria-current="{% if page.url == g.url %}page{% else %}true{% endif %}"{% endif %}>{{ g.titulo }}</a>
+{% endif %}{% endfor %}    </nav>
+    <div class="barra-acciones">
+      <button class="boton-barra" type="button" data-buscar="" aria-haspopup="dialog" aria-label="Buscar en el sitio" title="Buscar">{% include iconos.html icono="lupa" %}</button>
+      <button class="boton-barra" type="button" id="cambiarTema" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro u oscuro">{% include iconos.html icono="luna" %}</button>
+      <button class="boton-barra abrir-menu" type="button" id="abrirMenu" aria-expanded="false" aria-controls="menu" aria-label="Menú">{% include iconos.html icono="menu" %}</button>
+    </div>
+  </div>
+</header>
