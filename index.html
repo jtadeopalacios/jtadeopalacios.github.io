@@ -1,0 +1,109 @@
+---
+# Página de inicio. Aquí están sus textos; los libros, ensayos, citas y actividades llegan solos desde _data y _posts.
+# title, titulo_seo y description definen cómo aparece esta página en Google.
+layout: sitio
+seccion: "inicio"
+permalink: /
+title: "Tadeo Palacios"
+titulo_seo: "Tadeo Palacios | Escritor e investigador peruano"
+description: "Tadeo Palacios (Jesús Tadeo Palacios Valverde), escritor e investigador peruano, autor de Mañana nunca llega. Candidato a doctor en Literatura Hispanoamericana (PUCP)."
+---
+{% include laurel.html %}
+<!-- ========== PRESENTACIÓN ========== -->
+<section class="inicio vino">
+  <div class="inicio-in">
+    <div class="inicio-texto">
+      <h1>Tadeo<br>Palacios</h1>
+      <p class="oficio">Autor, docente, investigador, editor y abogado</p>
+      <p class="semblanza">Candidato a doctor en Literatura Hispanoamericana por la Pontificia Universidad Católica del Perú. Autor del libro de cuentos <em>Mañana nunca llega</em> (Pesopluma, 2021).</p>
+      <p class="botones"><a class="boton claro" href="/obra/">Obra de ficción</a><a class="boton claro linea" href="/ensayos/">Ensayos</a><a class="boton claro linea" href="/biografia/">Biografía</a></p>
+      <div class="inicio-base">
+        <ul class="redes" aria-label="Correo, redes y perfiles académicos">
+{% for p in site.data.perfiles %}          <li><a href="{{ p.url | escape }}" target="_blank" rel="noopener me" aria-label="{{ p.nombre }}" title="{{ p.nombre }}">{% include iconos.html icono=p.icono %}</a></li>
+{% endfor %}        </ul>
+        <a class="bajar-cv" href="/cv.pdf" target="_blank" rel="noopener">{% include iconos.html icono="descarga" %}Descargar CV</a>
+      </div>
+    </div>
+    <figure class="retrato"><img src="/foto.jpg" alt="Retrato de Tadeo Palacios, escritor e investigador peruano" width="960" height="936" fetchpriority="high"></figure>
+  </div>
+</section>
+
+<!-- ========== ESTANTE: las obras llegan desde _data/obras.yml ========== -->
+<section class="estante" aria-labelledby="estante">
+  <div class="estante-cab">
+    <h2 id="estante">Libros y relatos</h2>
+    <a class="ver-todo" href="/obra/">Ver toda la obra</a>
+    <div class="flechas"><button type="button" class="boton-icono" data-mover="-1" aria-controls="estanteLista" aria-label="Ver portadas anteriores">{% include iconos.html icono="izquierda" %}</button><button type="button" class="boton-icono" data-mover="1" aria-controls="estanteLista" aria-label="Ver más portadas">{% include iconos.html icono="derecha" %}</button></div>
+  </div>
+  <ul class="estante-lista" id="estanteLista" tabindex="0" aria-label="Portadas">
+{% for o in site.data.obras %}{% assign ini = o.url | slice: 0, 1 %}    <li><a href="{{ o.url | escape }}"{% if ini != "/" %} target="_blank" rel="noopener"{% endif %}>{% include portada.html obra=o %}<b{% if o.relato %} class="relato"{% endif %}>{{ o.titulo }}</b><span>{{ o.tipo }}, {{ o.anio }}</span></a></li>
+{% endfor %}  </ul>
+</section>
+
+<!-- ========== INVESTIGACIÓN: ensayos de _data/ensayos.yml y temas de _data/temas.yml ========== -->
+{% assign por_anio = site.data.ensayos | group_by: "anio" | sort: "name" | reverse %}{% assign n = 0 %}
+<section class="hoja investigacion" aria-labelledby="investigacion">
+  <div>
+    <h2 id="investigacion">Ensayos recientes</h2>
+    <ul class="recientes">
+{% for g in por_anio %}{% for e in g.items %}{% if n < 4 %}{% assign n = n | plus: 1 %}      <li><a href="{{ e.enlaces[0].url | escape }}" target="_blank" rel="noopener"><b>{{ e.titulo }}</b><span>{{ e.publicacion }}, {{ e.anio }}</span></a></li>
+{% endif %}{% endfor %}{% endfor %}    </ul>
+    <p><a class="ver-todo" href="/ensayos/">Ver las {{ site.data.ensayos.size }} publicaciones</a></p>
+  </div>
+  <div class="temas">
+    <h2>Autores y temas</h2>
+    <p>Elige uno y verás juntos los libros, ensayos, ponencias, cursos y entradas del blog que le corresponden.</p>
+    <div class="temas-lista">{% for t in site.data.temas %}<button type="button" data-buscar="{{ t }}">{{ t }}</button>{% endfor %}</div>
+  </div>
+</section>
+
+<!-- ========== CRÍTICA: las citas llegan desde _data/citas.yml ========== -->
+<section class="franja vino critica" aria-labelledby="critica">
+  <div class="hoja">
+    <div class="critica-libro">
+      <h2 id="critica">Lo que dicen de <em>Mañana nunca llega</em></h2>
+      {% include video.html codigo="5RN82l5wHlI" titulo="el tráiler de Mañana nunca llega" %}
+      <p class="botones"><a class="boton claro" href="/obra/manana-nunca-llega/">Ver el libro</a></p>
+    </div>
+    <div class="citas">
+      <ul class="citas-lista" id="citasLista" tabindex="0" aria-label="Citas">
+{% for c in site.data.citas %}        <li><blockquote{% if c.corta.size > 180 %} class="extensa"{% endif %}><p>{{ c.corta }}</p><footer>{{ c.autor }}</footer></blockquote></li>
+{% endfor %}      </ul>
+      <div class="flechas"><button type="button" class="boton-icono" data-mover="-1" aria-controls="citasLista" aria-label="Cita anterior">{% include iconos.html icono="izquierda" %}</button><button type="button" class="boton-icono" data-mover="1" aria-controls="citasLista" aria-label="Cita siguiente">{% include iconos.html icono="derecha" %}</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== NOVEDADES ========== -->
+{% assign actos = site.data.actividades | sort: "fecha" | reverse %}{% assign entrada = site.posts.first %}
+<section class="novedades">
+  <a class="novedad-foto" href="/obra/antologia-del-cuento-peruano/">
+    <img src="/galeria/fil-buenos-aires-1.jpg" alt="Tadeo Palacios con micrófono en la mano durante la presentación del libro" width="1600" height="1065" loading="lazy">
+    <span><b><em>Antología del cuento peruano</em> en la Feria Internacional del Libro de Buenos Aires</b>Ver la presentación</span>
+  </a>
+  <div class="novedad-lista">
+    <section class="novedad" aria-labelledby="nov-act">
+      <h2 id="nov-act" data-proxima="Próxima actividad">Última actividad</h2>
+      <ul id="actoPortada">
+{% for a in actos limit: 8 %}        <li data-ini="{{ a.fecha }}" data-fin="{{ a.fecha_fin | default: a.fecha }}"><a href="/actividades/#evento-{{ a.fecha }}"><b>{{ a.titulo }}</b><span>{% assign f = a.fecha | split: "-" %}{% assign m1 = f[1] | plus: 0 | minus: 1 %}{{ a.lugar }}, {{ site.data.meses[m1] }} de {{ f[0] }}</span></a></li>
+{% endfor %}      </ul>
+      <a class="ver-todo" href="/actividades/">Ver las actividades</a>
+    </section>
+{% if entrada %}    <section class="novedad" aria-labelledby="nov-blog">
+      <h2 id="nov-blog">Lo último del blog</h2>
+      <a href="{{ entrada.url }}"><b>{{ entrada.title | escape }}</b><span>{{ entrada.resumen | default: entrada.excerpt | strip_html | strip_newlines | truncate: 160 | escape }}</span></a>
+      <a class="ver-todo" href="/blog/">Ir al blog</a>
+    </section>
+{% endif %}  </div>
+</section>
+
+<!-- ========== DISTINCIONES EN SELLOS DE LAUREL: para cambiar una, edita su bloque <li> ========== -->
+<section class="hoja distinciones" aria-labelledby="distinciones">
+  <h2 id="distinciones">Distinciones</h2>
+  <ul>
+    <li><a class="sello" href="/obra/el-hipocampo-de-oro/"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#laurel"/></svg><span><b>Finalista del 7.° Concurso Nacional de Narrativa Gráfica del Perú</b><small>MINCUL, CASLIT y Alianza Francesa</small><strong>2025</strong></span></a></li>
+    <li><a class="sello" href="/premios/"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#laurel"/></svg><span><b>Ganador del Concurso Nacional de Cuento «Nuestros Relatos»</b><small>PCM y Programa Bicentenario del Perú</small><strong>2020</strong></span></a></li>
+    <li><a class="sello" href="/premios/"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#laurel"/></svg><span><b>Ganador del Concurso «Duelo de Escritura Espontánea»</b><small>Alianza Francesa</small><strong>2019</strong></span></a></li>
+  </ul>
+  <p><a class="ver-todo" href="/premios/">Ver todas las distinciones</a></p>
+</section>
