@@ -1,9 +1,25 @@
 ---
 # Publica la sección «Podcasts» en la dirección /podcasts/
-# title y description son lo que Google muestra en sus resultados. El contenido está en _layouts/sitio.html.
+# title y description son lo que Google muestra en sus resultados; h1 e intro, lo que se lee en la franja de título.
 layout: sitio
 seccion: "podcasts"
 permalink: /podcasts/
 title: "Podcasts"
 description: "Podcasts y audiorrelatos de Tadeo Palacios: Tramas abiertas (Doctorado en Literatura Hispanoamericana PUCP), Audiorrelatos PUCP y Proyecto Machete."
+h1: "Podcasts"
+intro: "Proyectos sonoros y audiovisuales en los que he participado."
 ---
+<!-- Los podcasts se agregan en _data/podcasts.yml -->
+<div class="hoja">
+  <ul class="podcasts">
+{% for p in site.data.podcasts %}    <li id="podcast-{{ forloop.index }}">
+      <div>
+        <span class="obra-tipo">{{ p.tipo }}</span>
+        <h2>{{ p.titulo }}</h2>
+        <p>{{ p.detalle }}</p>
+        <ul class="enlaces"><li><a href="https://open.spotify.com/{{ p.spotify }}" target="_blank" rel="noopener">Escuchar en Spotify</a></li></ul>
+      </div>
+      <iframe title="{{ p.titulo | strip_html | escape }} en Spotify" src="https://open.spotify.com/embed/{{ p.spotify }}?utm_source=generator&amp;theme=0" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </li>
+{% endfor %}  </ul>
+</div>

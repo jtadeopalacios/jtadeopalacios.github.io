@@ -1,6 +1,6 @@
 ---
 # Publica la sección «Mañana nunca llega» en la dirección /obra/manana-nunca-llega/
-# title y description son lo que Google muestra en sus resultados. El contenido está en _layouts/sitio.html.
+# title y description son lo que Google muestra en sus resultados; h1 e intro, lo que se lee en la franja de título.
 layout: sitio
 seccion: "manana-nunca-llega"
 permalink: /obra/manana-nunca-llega/
@@ -13,4 +13,35 @@ padre_url: "/obra/"
 tipo: "libro"
 imagen: "/portadas/manana-nunca-llega.jpg"
 imagen_alt: "Portada de Mañana nunca llega"
+cintillo: false
 ---
+{% assign libro = site.data.obras | where: "url", page.url | first %}
+<header class="cintillo vino libro">
+  <div class="cintillo-in">
+    <nav class="migas" aria-label="Ubicación"><a href="/obra/">Obra de ficción</a><span aria-hidden="true">/</span><span aria-current="page">{{ page.title }}</span></nav>
+    {% include portada.html obra=libro alt=libro.alt %}
+    <div class="libro-datos">
+      <span class="obra-tipo">{{ libro.tipo }}, {{ libro.anio }}</span>
+      <h1><em>Mañana nunca llega</em></h1>
+      <p>Pesopluma, Serie Iceberg, 2021.</p>
+      <p class="botones"><a class="boton claro" href="https://pesopluma.net/tienda/manana-nunca-llega/" target="_blank" rel="noopener">Comprar en Pesopluma</a><a class="boton claro linea" href="https://www.buscalibre.pe/libro-manana-nunca-llega/9786124416286/p/54377122" target="_blank" rel="noopener">Comprar en Buscalibre</a><a class="boton claro linea" href="https://www.goodreads.com/book/show/59654356-ma-ana-nunca-llega" target="_blank" rel="noopener">Goodreads</a></p>
+    </div>
+  </div>
+</header>
+<!-- Las citas se editan en _data/citas.yml -->
+<div class="hoja">
+{% for c in site.data.citas %}{% if c.contratapa %}  <section class="contratapa">
+    <h2>Texto de contratapa</h2>
+    <blockquote><p>{{ c.larga }}</p><footer>{{ c.autor }}</footer></blockquote>
+  </section>
+{% endif %}{% endfor %}  <section>
+    <h2>Opiniones de autores</h2>
+    <div class="opiniones">
+{% for c in site.data.citas %}{% unless c.contratapa %}      <blockquote><p>{{ c.larga }}</p><footer>{{ c.autor }}</footer></blockquote>
+{% endunless %}{% endfor %}    </div>
+  </section>
+  <section>
+    <h2>Tráiler</h2>
+    {% include video.html codigo="5RN82l5wHlI" titulo="el tráiler de Mañana nunca llega" %}
+  </section>
+</div>

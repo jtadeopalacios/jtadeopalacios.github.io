@@ -1,9 +1,36 @@
 ---
 # Publica la sección «Blog» en la dirección /blog/
-# title y description son lo que Google muestra en sus resultados. El contenido está en _layouts/sitio.html.
+# title y description son lo que Google muestra en sus resultados; h1 e intro, lo que se lee en la franja de título.
 layout: sitio
 seccion: "blog"
 permalink: /blog/
 title: "Blog"
 description: "Blog de Tadeo Palacios: ensayos, reseñas, notas de lectura y textos de archivo sobre literatura peruana e hispanoamericana."
+h1: "Blog"
+intro: "Ensayos, reseñas, notas de lectura y textos de archivo."
 ---
+<!-- Las entradas se agregan en la carpeta _posts; aquí se ordenan solas por año -->
+<div class="hoja" id="blog">
+{% if site.posts.size == 0 %}  <p class="vacio">Muy pronto publicaré aquí mis primeras entradas.</p>
+{% else %}  <div class="blog-filtros">
+    <label class="campo-buscar">{% include iconos.html icono="lupa" %}<input type="search" id="blogBuscar" placeholder="Buscar por título o tema" aria-label="Buscar en el blog"></label>
+{% assign cats = "" | split: "" %}{% assign tags = "" | split: "" %}{% for post in site.posts %}{% assign c = post.categoria | default: "Ensayo" %}{% unless cats contains c %}{% assign cats = cats | push: c %}{% endunless %}{% for t in post.etiquetas %}{% unless tags contains t %}{% assign tags = tags | push: t %}{% endunless %}{% endfor %}{% endfor %}{% if cats.size > 1 %}    <div class="filtros" role="group" aria-label="Categorías" id="blogCategorias">{% for c in cats %}<button class="ficha" type="button" data-cat="{{ c | escape }}" aria-pressed="false">{{ c | escape }}</button>{% endfor %}</div>
+{% endif %}{% assign tags = tags | sort %}{% if tags.size > 0 %}    <div class="filtros" role="group" aria-label="Etiquetas" id="blogEtiquetas">{% for t in tags %}<button class="ficha" type="button" data-tag="{{ t | escape }}" aria-pressed="false">{{ t | escape }}</button>{% endfor %}</div>
+{% endif %}  </div>
+  <p class="vacio" id="blogVacio" hidden>Ninguna entrada coincide con esos filtros. <button type="button" class="ficha" id="blogLimpiar">Ver todas</button></p>
+{% assign anios = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}{% for a in anios %}  <section class="blog-anio" id="b-{{ a.name }}">
+    <h2>{{ a.name }}</h2>
+    <ul>
+{% for post in a.items %}      <li class="entrada-fila" data-cat="{{ post.categoria | default: "Ensayo" | escape }}" data-tags="|{{ post.etiquetas | join: "|" | escape }}|">
+        <a href="{{ post.url }}">
+          {% if post.imagen and post.imagen != "" %}<img src="{{ post.imagen }}" alt="" loading="lazy">{% else %}<span class="sin-img" aria-hidden="true"></span>{% endif %}
+          <span class="fila-texto">
+            <span class="obra-tipo">{{ post.categoria | default: "Ensayo" | escape }}, {% assign mi = post.date | date: "%-m" | minus: 1 %}{{ post.date | date: "%-d" }} de {{ site.data.meses[mi] }}{% if post.archivo and post.archivo != "" %}. Incluye PDF{% endif %}</span>
+            <b>{{ post.title | escape }}</b>
+            <span>{{ post.resumen | default: post.excerpt | strip_html | strip_newlines | truncate: 240 | escape }}</span>
+          </span>
+        </a>
+      </li>
+{% endfor %}    </ul>
+  </section>
+{% endfor %}{% endif %}</div>

@@ -1,9 +1,38 @@
 ---
 # Publica la sección «Contacto» en la dirección /contacto/
-# title y description son lo que Google muestra en sus resultados. El contenido está en _layouts/sitio.html.
+# title y description son lo que Google muestra en sus resultados; h1 e intro, lo que se lee en la franja de título.
 layout: sitio
 seccion: "contacto"
 permalink: /contacto/
 title: "Contacto"
 description: "Contacto de Tadeo Palacios para colaboraciones académicas, participaciones en eventos, asesoría y consultas editoriales."
+h1: "Escríbeme"
+intro: "Para colaboraciones académicas, participaciones en eventos, asesoría, consultas editoriales o para dialogar."
 ---
+<div class="hoja contacto">
+  <section aria-labelledby="directo">
+    <h2 id="directo">Contacto directo</h2>
+    <p class="correo"><a href="{{ site.data.perfiles[0].url | escape }}" target="_blank" rel="noopener">tadeo.palacios@pucp.edu.pe</a></p>
+    <p class="botones"><a class="boton" href="{{ site.data.perfiles[0].url | escape }}" target="_blank" rel="noopener">{% include iconos.html icono="correo" %}Escribir en Gmail</a><button class="boton linea" type="button" data-copiar="tadeo.palacios@pucp.edu.pe">Copiar correo</button><a class="boton linea" href="{{ site.data.perfiles[1].url | escape }}" target="_blank" rel="noopener">{% include iconos.html icono="whatsapp" %}WhatsApp</a></p>
+    <h2>Perfiles</h2>
+    <ul class="perfiles">
+{% for p in site.data.perfiles offset: 2 %}      <li><a href="{{ p.url | escape }}" target="_blank" rel="noopener me">{% include iconos.html icono=p.icono %}<span>{{ p.texto }}</span></a></li>
+{% endfor %}    </ul>
+  </section>
+  <section aria-labelledby="comentario">
+    <h2 id="comentario">Deja un comentario</h2>
+    <p>Si leíste alguno de mis textos o quieres compartirme una idea, este es el momento.</p>
+    <!-- El formulario usa el servicio gratuito FormSubmit. Para recibir los mensajes en otro correo, cambia la dirección en data-email y en action. -->
+    <form class="formulario" id="formulario" data-email="tadeo.palacios@pucp.edu.pe" action="https://formsubmit.co/tadeo.palacios@pucp.edu.pe" method="POST">
+      <label>Nombre<input type="text" id="f-nombre" name="nombre" required autocomplete="name"></label>
+      <label>Correo electrónico<input type="email" id="f-correo" name="correo" required autocomplete="email"></label>
+      <label>Comentario<textarea id="f-comentario" name="comentario" rows="6" required></textarea></label>
+      <input type="hidden" name="_subject" value="Nuevo comentario desde tu página web">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <div class="trampa" aria-hidden="true"><label>No llenar<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <div class="botones"><button class="boton" type="submit">Enviar comentario</button><span class="nota">Tu correo solo se usará para responderte.</span></div>
+      <p class="formulario-estado" id="formEstado" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</div>

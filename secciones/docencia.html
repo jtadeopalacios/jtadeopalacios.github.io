@@ -1,9 +1,24 @@
 ---
 # Publica la sección «Docencia» en la dirección /docencia/
-# title y description son lo que Google muestra en sus resultados. El contenido está en _layouts/sitio.html.
+# title y description son lo que Google muestra en sus resultados; h1 e intro, lo que se lee en la franja de título.
 layout: sitio
 seccion: "docencia"
 permalink: /docencia/
 title: "Docencia"
 description: "Cursos dictados por Tadeo Palacios en el Centro de Estudios Orientales de la PUCP, la Universidad Nacional de Piura y la Universidad Tecnológica del Perú."
+h1: "Experiencia docente"
+intro: "Cursos dictados en la PUCP, la Universidad Nacional de Piura y la Universidad Tecnológica del Perú."
 ---
+<!-- Los cursos se agregan en _data/docencia.yml -->
+<div class="hoja">
+{% assign anio = "" %}<ol class="anios">
+{% for x in site.data.docencia %}{% if x.anio != anio %}{% if anio != "" %}    </ul>
+  </li>
+{% endif %}{% assign anio = x.anio %}  <li class="anio" id="a-{{ anio }}">
+    <h2>{{ anio }}</h2>
+    <ul>
+{% endif %}      <li id="curso-{{ forloop.index }}"><b>{{ x.curso }}</b><p>{{ x.lugar }} Semestre {{ x.periodo }}{% if x.fechas %}, {{ x.fechas }}{% endif %}.</p></li>
+{% endfor %}    </ul>
+  </li>
+</ol>
+</div>
