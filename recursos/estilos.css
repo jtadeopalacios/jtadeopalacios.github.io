@@ -652,3 +652,5 @@ html:not(.js) .blog-filtros { display: none; }
 .recientes a.boton-ref { display: inline-block; padding: 9px 16px; border: 1px solid var(--enlace); border-radius: 999px; background: var(--enlace); color: #fff; font: 600 15px/1.2 var(--titulo); text-decoration: none; }
 .recientes a.boton-ref.linea { background: transparent; color: var(--enlace); }
 .recientes a.boton-ref:hover, .recientes a.boton-ref:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+
+.podcasts iframe.video { aspect-ratio: 16 / 9; height: auto; }
