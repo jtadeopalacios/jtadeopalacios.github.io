@@ -3,22 +3,28 @@ title: 'El influjo salingeriano en Guillermo Niño de Guzmán y Pilar Dughi: sui
 categoria: Ensayo
 etiquetas: [Pilar Dughi, Guillermo Niño de Guzmán, J. D. Salinger, Narrativa peruana]
 resumen: Lectura intertextual del suicidio en Salinger, Niño de Guzmán y Dughi, atenta a las representaciones de género y a la violencia intrafamiliar.
+bajada: "El presente ensayo pretende dilucidar la relación que existe entre el abordaje que J. D. Salinger hace del suicidio en su relato “Un día perfecto para el pez banana” (1948) y la propuesta de dos de los narradores peruanos más célebres de la generación de la década de 1980: Guillermo Niño de Guzmán y Pilar Dughi."
 enlace: https://www.dykinson.com/libros/textos-olvidados-archivos-perifericos-y-archivos-inusuales-9791370064792/
 ---
 
 Publicado originalmente en M. Mascarell García, M. Arriaga Flórez y F. Denegri (Eds.), *Textos olvidados. Archivos periféricos y archivos inusuales* (pp. 391-396). Dykinson, 2025.
 
-## Resumen
+<div class="introito" markdown="1">
 
 El presente ensayo pretende dilucidar la relación que existe entre el abordaje que J. D. Salinger hace del suicidio en su relato *“Un día perfecto para el pez banana”* (1948) y la propuesta de dos de los narradores peruanos más célebres de la generación de la década de 1980: Guillermo Niño de Guzmán, en su historia *“Caballos de medianoche”* (1984), y Pilar Dughi, en *“Apúrense por favor”* (1996). Para ello, se propone una lectura intertextual de los relatos mencionados, enfocada en las representaciones de género atravesadas por dinámicas de violencia intrafamiliar y en las nociones teóricas que ilustran al suicidio como un signo/consecuencia de un ineludible malestar social.
 
 *Palabras clave:* J. D. Salinger, Pilar Dughi, Guillermo Niño de Guzmán, cuento peruano del siglo XX, suicidio.
 
-## Abstract
+</div>
+
+<details class="abstract-en" markdown="1">
+<summary>Abstract</summary>
 
 This essay seeks to elucidate the relationship between J.D. Salinger’s treatment of suicide in “A perfect day for Bananfish” and the narrative projects of two of the most prominent peruvian writers of the 1980s generation: Guillermo Niño de Guzmán in “Caballos de medianoche” (1984) and Pilar Dughi in “Apúrense por favor” (1996). To this end, it proposes an intertextual reading of the aforementioned stories, focusing on gender representations shaped by dynamics of domestic violence and on theoretical perspectives that conceive suicide as both a sign and consequence of an unavoidable social malaise.
 
 *Keywords:* Salinger, Pilar Dughi, Guillermo Niño de Guzmán, Peruvian short fiction of the twentieth century, suicide.
+
+</details>
 
 ## 1. La generación del desencanto
 

@@ -3,11 +3,20 @@ title: Cuerpo atormentado y necropolítica en Purgatorio (1979) de Raúl Zurita
 categoria: Ensayo
 etiquetas: [Raúl Zurita, Poesía chilena, Memoria]
 resumen: Lectura de Purgatorio de Raúl Zurita desde la memoria emblemática, el cuerpo atormentado y la necropolítica.
+bajada: "A partir de Purgatorio (1979), primer poemario de Raúl Zurita (Santiago de Chile, 1950), el trabajo propone una lectura sobre la relación entre el cuerpo del individuo torturado en la dictadura y la consolidación de un orden autoritario y criminal."
 imagen: /portadas/espinela-10.jpg
 enlace: https://revistas.pucp.edu.pe/index.php/espinela/article/view/26178
 ---
 
 Publicado originalmente en *Espinela*, n.º 10 (2022), pp. 60-68.
+
+<div class="introito" markdown="1">
+
+A partir de *Purgatorio* (1979), primer poemario de Raúl Zurita (Santiago de Chile, 1950), el trabajo propone una lectura sobre la relación entre el cuerpo del individuo torturado en la dictadura y la consolidación de un orden autoritario y criminal. De este modo, sobre la base de la categoría de la necropolítica, se aborda la expresión del sufrimiento corporal desde el uso de un lenguaje poético que apela a las evocaciones míticas, la intervención de documentos, la incorporación de recursos gráficos, lógicos y matemáticos y la recomposición de la sintaxis para intentar transmitir lo insondable del castigo (auto)infligido en el marco de un régimen dictatorial.
+
+*Palabras clave:* Raúl Zurita, Purgatorio, Cuerpo atormentado, Necropolítica, Dictadura, Chile.
+
+</div>
 
 La obra poética de Raúl Zurita tiene como núcleo central al golpe de Estado que el general Augusto Pinochet, al mando de las Fuerzas Armadas, perpetró contra el gobierno democrático del presidente Salvador Allende, el 11 de septiembre de 1973. Aquel incidente nefasto y la dictadura que inauguraría en Chile hasta mayo de 1990, consolidó el vitalismo trágico que caracteriza la producción zuritana: un universo que se alimenta a partir de las memorias y consecuencias de la violencia sobre los cuerpos, los espíritus y el paisaje. El propio Zurita padeció en carne propia el destino que el quiebre del orden constitucional supuso para la vida del país[^1]: la ruptura de cualquier noción de respeto por los derechos humanos, la instauración de un régimen de vulneración de libertades y garantías mínimas de sobrevivencia, la imposición de una censura institucional como mecanismo de dominación, el empoderamiento de sectores ultra conservadores y recalcitrantes y la adopción de un modelo económico que priorizó el bienestar de ciertos reductos de la gran inversión oligopólica, mediante, por ejemplo, las privatizaciones, por encima de las necesidades de una población civil precarizada.
 

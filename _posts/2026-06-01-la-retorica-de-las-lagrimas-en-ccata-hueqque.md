@@ -3,11 +3,29 @@ title: La retórica de las lágrimas en «Ccata Hueqque» de Clorinda Matto de T
 categoria: Ensayo
 etiquetas: [Clorinda Matto de Turner, Literatura peruana del siglo XIX, Emociones]
 resumen: Lectura del relato «Ccata Hueqque» de Clorinda Matto de Turner a partir de la retórica de las lágrimas y de las emociones como forma de resistencia.
+bajada: "El ensayo propone una lectura de la tradición “Ccata Hueqque” de Clorinda Matto de Turner a partir de la retórica de las lágrimas, procedimiento propuesto por Ana Peluffo, mediante el cual la autora construye un sujeto indígena ante el lector criollo de modo que pueda gestarse el reconocimiento pleno de su humanidad."
 imagen: /portadas/espinela-14.jpg
 enlace: https://revistas.pucp.edu.pe/index.php/espinela/article/view/35647
 ---
 
 Publicado originalmente en *Espinela*, n.º 14 (2026), pp. 50-57.
+
+<div class="introito" markdown="1">
+
+El ensayo propone una lectura de la tradición “Ccata Hueqque” de Clorinda Matto de Turner a partir de la retórica de las lágrimas, procedimiento propuesto por Ana Peluffo, mediante el cual la autora construye un sujeto indígena ante el lector criollo de modo que pueda gestarse el reconocimiento pleno de su humanidad. Se analiza cómo esta retórica trasciende en la tradición el discurso de la compasión que suscita el llanto de los indígenas ―quienes son víctimas del despojo y la violencia de los conquistadores españoles―, y cómo los dota de agencia al transformar su dolor en furia y resistencia tras el asesinato del inca Atahualpa.
+
+*Palabras clave:* Ccata Hueqque, Retórica de las lágrimas, Agencia, Sujeto indígena, Clorinda Matto de Turner.
+
+</div>
+
+<details class="abstract-en" markdown="1">
+<summary>Abstract</summary>
+
+This essay offers an interpretation of Clorinda Matto de Turner’s “Ccata Hueqque” tradition, drawing on the “rhetoric of tears” —a framework proposed by Ana Peluffo— through which the author constructs an Indigenous subject for the criollo reader, thereby fostering a full recognition of that subject’s humanity. The analysis explores how this rhetoric transcends a mere discourse of compassion —evoked by the weeping of Indigenous people who are victims of dispossession and violence at the hands of Spanish conquerors— and instead endows them with agency by transforming their pain into fury and resistance following the murder of the Inca Atahualpa.
+
+*Keywords:* Ccata Hueqque, Rhetoric of tears, Agency, Indigenous subject, Clorinda Matto de Turner.
+
+</details>
 
 El nombre de Clorinda Matto de Turner (Cusco, 1852 - Buenos Aires, 1909) suele asociarse con la novela indigenista peruana gracias a la publicación de *Aves sin nido* (1889), *Índole* (1891) y *Herencia* (1895), novelas que consagraron a la autora cusqueña como una de las cultoras más relevantes de la narrativa latinoamericana finisecular. Su obra está animada por un legítimo clamor de denuncia de los lastres sociales y abusos perpetrados contra indígenas y mujeres por el clero, los terratenientes y los agentes del Estado, en particular, aquellos encargados de la justicia y la administración gubernamental.
 

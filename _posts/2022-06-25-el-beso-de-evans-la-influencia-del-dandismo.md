@@ -3,19 +3,31 @@ title: '«El beso de Evans»: la influencia del dandismo en un cuento de Abraham
 categoria: Ensayo
 etiquetas: [Abraham Valdelomar, Dandismo, Cuento peruano]
 resumen: Estudio del influjo del dandismo en el relato «El beso de Evans» y en la figura de Abraham Valdelomar.
+bajada: "Mediante el presente artículo, y a través del estudio del relato «El beso de Evans: un cuento cinematográfico», escrito y publicado por Abraham Valdelomar en 1911 e incluido en el famoso cuentario El caballero Carmelo, de 1918, se pretende reflexionar en torno a la figura —hasta cierto punto relegada o anecdótica— del autor como dandi."
 imagen: /portadas/archivo-vallejo-9.jpg
 enlace: https://doi.org/10.31381/archivoVallejo.v5n9.5231
 ---
 
 Publicado originalmente en *Archivo Vallejo*, 5(9), 133-164. https://doi.org/10.31381/archivoVallejo.v5n9.5231
 
-## Resumen
+<div class="introito" markdown="1">
 
-Mediante el presente artículo, y a través del estudio del relato «El beso de Evans: un cuento cinematográfico», escrito y publicado por Abraham Valdelomar en 1911 e incluido en el famoso cuentario *El caballero Carmelo,* de 1918, se pretende reflexionar en torno a la figura —hasta cierto punto relegada o anecdótica— del autor como dandi; de modo que sea posible constatar y evidenciar el influjo determinante que tuvo el dandismo en la creación de esta particular pieza literaria del autor iqueño. Para ello, repararemos primero en la noción crítica del desdoblamiento y la dicotomía que pretende aislar al Valdelomar canónico, de obra tradicional criolla, de su faceta performativa dandi; y luego procederemos a comprobar si aquello resulta unívocamente válido (o deseable) para el estudio de su obra literaria. Palabras clave: Abraham Valdelomar; «El beso de Evans»; dandismo; cuento peruano; modernismo. 
+Mediante el presente artículo, y a través del estudio del relato «El beso de Evans: un cuento cinematográfico», escrito y publicado por Abraham Valdelomar en 1911 e incluido en el famoso cuentario *El caballero Carmelo,* de 1918, se pretende reflexionar en torno a la figura —hasta cierto punto relegada o anecdótica— del autor como dandi; de modo que sea posible constatar y evidenciar el influjo determinante que tuvo el dandismo en la creación de esta particular pieza literaria del autor iqueño. Para ello, repararemos primero en la noción crítica del desdoblamiento y la dicotomía que pretende aislar al Valdelomar canónico, de obra tradicional criolla, de su faceta performativa dandi; y luego procederemos a comprobar si aquello resulta unívocamente válido (o deseable) para el estudio de su obra literaria.
 
-## Abstract
+*Palabras clave:* Abraham Valdelomar; «El beso de Evans»; dandismo; cuento peruano; modernismo.
 
-This article is based on the study of the story «El beso de Evans: un cuento cinematográfico», written and published by Abraham Valdelomar in 1911 and included in the famous story *El caballero Carmelo,* of 1918. The objective of the text is to reflect on the figure -to a certain extent relegated or anecdotalof the author as a dandy; and, likewise, to verify and to evidence the determinant influence that dandyism had in the creation of this particular literary piece of the author from Iquique. For this purpose, we first focus on the critical notion of the split and the dichotomy that tries to isolate the canonical Valdelomar, of traditional Creole work, from his dandy performative facet; and then we will proceed to check if this is univocally valid (or desirable) for the study of his literary work. Key words: Abraham Valdelomar; «El beso de Evans»; dandyism; Peruvian short story; modernism. Indexing terms: middle class; short stories; Peru (Source: Unesco Thesaurus).
+</div>
+
+<details class="abstract-en" markdown="1">
+<summary>Abstract</summary>
+
+This article is based on the study of the story «El beso de Evans: un cuento cinematográfico», written and published by Abraham Valdelomar in 1911 and included in the famous story *El caballero Carmelo,* of 1918. The objective of the text is to reflect on the figure -to a certain extent relegated or anecdotalof the author as a dandy; and, likewise, to verify and to evidence the determinant influence that dandyism had in the creation of this particular literary piece of the author from Iquique. For this purpose, we first focus on the critical notion of the split and the dichotomy that tries to isolate the canonical Valdelomar, of traditional Creole work, from his dandy performative facet; and then we will proceed to check if this is univocally valid (or desirable) for the study of his literary work.
+
+*Key words:* Abraham Valdelomar; «El beso de Evans»; dandyism; Peruvian short story; modernism.
+
+*Indexing terms:* middle class; short stories; Peru (Source: Unesco Thesaurus).
+
+</details>
 
 ## 1. Disputas dicotómicas: entre el dandismo y la aceptación
 
