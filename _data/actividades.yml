@@ -55,8 +55,11 @@
   lugar: "Centro de Estudios Orientales, PUCP. Lima"
   descripcion: "Ponencia: «<em>Dan Da Dan</em> de Yukinobu Tatsu: folklor tradicional, leyenda urbana y <em>weird fiction</em> en el manga y anime contemporáneo»."
   linkedin: ""
-  instagram: ""
+  instagram: "https://www.instagram.com/p/DS6rQVRjWyc/"
   enlace: ""
+  fotos:
+    - "/galeria/simposio-japoneses-2025-ponencia.jpg"
+    - "/galeria/simposio-japoneses-2025-credencial.jpg"
 
 - fecha: "2025-07-16"
   fecha_fin: "2025-07-19"
@@ -64,8 +67,10 @@
   lugar: "Pontificia Universidad Católica del Perú. Lima"
   descripcion: "Ponencia: «\"El cantar de la Zarca\" o la construcción transgresora del sujeto femenino heroico beligerante en la novela <em>La destrucción del reino</em> de Miguel Gutiérrez»."
   linkedin: ""
-  instagram: ""
+  instagram: "https://www.instagram.com/p/DMUdjZrMYjc/"
   enlace: ""
+  fotos:
+    - "/galeria/iili-2025-mesa.jpg"
 
 - fecha: "2025-06-04"
   fecha_fin: "2025-06-06"
