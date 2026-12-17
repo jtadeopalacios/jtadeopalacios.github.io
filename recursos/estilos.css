@@ -203,8 +203,13 @@ html:not(.js) .filtros, html:not(.js) [data-copiar], html:not(.js) [data-copiar-
 button:hover > .video-play { scale: 1.08; }
 
 /* ---------- Inicio: presentación ---------- */
-.inicio-in { --retrato: clamp(300px, min(35vw, calc((100svh - var(--barra) - 104px) * .8)), 480px); max-width: calc(var(--ancho) + 2 * var(--margen)); margin: 0 auto; padding: clamp(36px, 4vw, 56px) var(--margen); display: grid; grid-template-columns: minmax(0, 1fr) var(--retrato); column-gap: clamp(36px, 5.5vw, 84px); align-items: stretch; }
-.inicio-texto { display: flex; flex-direction: column; min-width: 0; }
+/* Dos tercios para el texto y un tercio para la foto, que llega hasta los bordes de la franja */
+.inicio { container-type: inline-size; }
+.inicio-in { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); min-height: clamp(500px, calc(100svh - var(--barra) - 56px), min(64vw, max(700px, 35vw))); }
+.inicio-texto {
+  display: flex; flex-direction: column; min-width: 0; padding: clamp(36px, 4vw, 60px) clamp(28px, 4.4vw, 72px) clamp(28px, 3vw, 44px);
+  padding-left: max(var(--margen), calc((100vw - var(--ancho)) / 2)); padding-left: max(var(--margen), calc((100cqi - var(--ancho)) / 2));
+}
 .inicio h1 { font-size: clamp(52px, 9.1vw, 132px); line-height: .88; letter-spacing: -.035em; margin: -.07em 0 0 -.045em; }
 .oficio { font: 650 clamp(18px, 1.6vw, 22px)/1.35 var(--titulo); margin: clamp(22px, 2.4vw, 34px) 0 10px; }
 .semblanza { max-width: 33em; margin-bottom: 26px; font-size: 19px; }
@@ -215,9 +220,9 @@ button:hover > .video-play { scale: 1.08; }
 .redes svg { width: 22px; height: 22px; }
 .bajar-cv { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; font: 620 16px/1.2 var(--titulo); text-underline-offset: .25em; }
 .bajar-cv svg { width: 18px; height: 18px; }
-/* La foto: recorte vertical 4 a 5, centrado en el rostro y las manos, con margen blanco de copia fotográfica */
-.retrato { margin: 0; align-self: center; width: var(--retrato); aspect-ratio: 4 / 5; border: 10px solid #fff; background: #fff; box-shadow: 0 26px 50px -22px rgb(0 0 0 / .6); }
-.retrato img { width: 100%; height: 100%; object-fit: cover; object-position: 45% 50%; }
+/* La foto: sin marco, llena su tercio de la franja; object-position decide qué parte se ve al recortar */
+.retrato { position: relative; margin: 0; overflow: hidden; }
+.retrato img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 44% 15%; }
 
 /* ---------- Inicio: estante ---------- */
 .estante { --alto: clamp(236px, 23vw, 312px); background: var(--papel-2); padding: clamp(40px, 4.6vw, 64px) 0 clamp(36px, 4vw, 56px); }
@@ -565,14 +570,13 @@ html:not(.js) .blog-filtros { display: none; }
 @media (max-width: 760px) {
   :root { --barra: 60px; }
   body { font-size: 17.5px; }
-  .inicio-in { grid-template-columns: minmax(0, 1fr); padding: 28px var(--margen) 34px; }
-  .inicio-texto { display: contents; }
-  .inicio h1 { font-size: clamp(48px, 17vw, 104px); margin-bottom: 24px; }
-  .retrato { order: 1; justify-self: center; width: min(100%, 420px); }
-  .oficio { order: 2; margin-top: 26px; }
-  .semblanza { order: 3; margin-bottom: 22px; font-size: 18px; }
-  .inicio .botones { order: 4; }
-  .inicio-base { order: 5; margin-top: 0; padding-top: 18px; }
+  .inicio-in { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .inicio-texto { padding: 30px var(--margen) 30px; }
+  .inicio h1 { font-size: clamp(48px, 17vw, 104px); }
+  .retrato { order: -1; aspect-ratio: 1; max-height: 62svh; width: 100%; }
+  .oficio { margin-top: 24px; }
+  .semblanza { margin-bottom: 22px; font-size: 18px; }
+  .inicio-base { margin-top: 0; padding-top: 18px; }
   .estante-cab { flex-wrap: wrap; gap: 0 16px; }
   .estante-cab h2 { width: 100%; }
   .distinciones > ul { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(var(--margen) * -1); padding-inline: var(--margen); }
