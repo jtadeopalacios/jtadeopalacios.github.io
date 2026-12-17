@@ -1,4 +1,18 @@
 ---
 layout: sitio
 ---
+<!-- ENTRADA DEL BLOG: cada archivo de _posts se publica con este diseño -->
+<article class="hoja entrada">
+  {% if page.imagen and page.imagen != "" %}<figure class="entrada-img"><img src="{{ page.imagen }}" alt=""></figure>{% endif %}
+  <div class="entrada-cuerpo">
+    <div class="prosa">
 {{ content }}
+    </div>
+    {% if page.archivo and page.archivo != "" %}<div class="adjunto"><div><strong>Documento adjunto (PDF)</strong><span>Puedes leerlo en pantalla o descargarlo.</span></div><div class="botones"><button class="boton" type="button" id="verPdf" data-archivo="{{ page.archivo }}">Leer aquí</button><a class="boton linea" href="{{ page.archivo }}" download>Descargar</a></div></div>
+    <div id="cajaPdf"></div>{% endif %}
+    {% if page.enlace and page.enlace != "" %}<p><a class="boton" href="{{ page.enlace }}" target="_blank" rel="noopener">Leer la publicación original</a></p>{% endif %}
+    {% if page.etiquetas and page.etiquetas != "" %}<div class="etiquetas"><span>Etiquetas</span>{% for t in page.etiquetas %}<a class="ficha" href="/blog/#etiqueta/{{ t | uri_escape }}">{{ t | escape }}</a>{% endfor %}</div>{% endif %}
+    <div class="compartir"><span>Compartir</span><button type="button" class="ficha" data-copiar="{{ site.url }}{{ page.url }}">Copiar enlace</button><a class="ficha" href="https://www.linkedin.com/sharing/share-offsite/?url={{ site.url | append: page.url | url_encode }}" target="_blank" rel="noopener">LinkedIn</a><a class="ficha" href="https://wa.me/?text={{ page.title | append: " " | append: site.url | append: page.url | url_encode | replace: "+", "%20" }}" target="_blank" rel="noopener">WhatsApp</a><a class="ficha" href="https://www.facebook.com/sharer/sharer.php?u={{ site.url | append: page.url | url_encode }}" target="_blank" rel="noopener">Facebook</a></div>
+    {% if page.previous or page.next %}<nav class="entrada-nav" aria-label="Otras entradas">{% if page.previous %}<a href="{{ page.previous.url }}"><span>Entrada anterior</span><b>{{ page.previous.title | escape }}</b></a>{% endif %}{% if page.next %}<a href="{{ page.next.url }}"><span>Entrada siguiente</span><b>{{ page.next.title | escape }}</b></a>{% endif %}</nav>{% endif %}
+  </div>
+</article>
