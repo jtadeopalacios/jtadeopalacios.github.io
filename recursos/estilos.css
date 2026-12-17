@@ -655,5 +655,5 @@ html:not(.js) .blog-filtros { display: none; }
 
 .podcasts iframe.video { aspect-ratio: 16 / 9; height: auto; }
 
-.audiolibro { padding-top: 8px; padding-bottom: clamp(40px, 6vw, 72px); }
-.audiolibro h2 { margin: 6px 0 10px; }
+
+.obra-video .video { width: 100%; align-self: flex-end; }
