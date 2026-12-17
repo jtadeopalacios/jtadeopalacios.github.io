@@ -46,7 +46,7 @@ description: "Tadeo Palacios (Jesús Tadeo Palacios Valverde), escritor e invest
   <div>
     <h2 id="investigacion">Ensayos recientes</h2>
     <ul class="recientes">
-{% for g in por_anio %}{% for e in g.items %}{% if n < 4 %}{% assign n = n | plus: 1 %}      <li><a class="rec-titulo" href="{{ e.enlaces[0].url | escape }}" target="_blank" rel="noopener"><b>{{ e.titulo }}</b><span>{{ e.publicacion }}, {{ e.anio }}</span></a>{% if e.entrada or e.pdf %}
+{% for g in por_anio %}{% for e in g.items %}{% if n < 4 %}{% assign n = n | plus: 1 %}      <li><a class="rec-titulo" href="{{ e.sitio | escape }}" target="_blank" rel="noopener"><b>{{ e.titulo }}</b><span>{{ e.publicacion }}, {{ e.anio }}</span></a>{% if e.entrada or e.pdf %}
         <p class="rec-botones">{% if e.entrada %}<a class="boton-ref" href="{{ '/blog/' | append: e.entrada | append: '/' | relative_url }}">Leer en el blog</a>{% endif %}{% if e.pdf %}<a class="boton-ref linea" href="{{ e.pdf | relative_url }}" download>Descargar original</a>{% endif %}</p>{% endif %}</li>
 {% endif %}{% endfor %}{% endfor %}    </ul>
     <p><a class="ver-todo" href="/ensayos/">Ver las {{ site.data.ensayos.size }} publicaciones</a></p>
