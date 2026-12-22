@@ -10,28 +10,22 @@ h1: "Actividades y eventos"
 intro: "Congresos, presentaciones, talleres y otras actividades, con enlaces a mis publicaciones en LinkedIn e Instagram."
 ---
 <!-- Las actividades se agregan en _data/actividades.yml. Las que tienen fecha futura pasan solas a «Próximas». -->
-{% assign mc = "ene,feb,mar,abr,may,jun,jul,ago,sep,oct,nov,dic" | split: "," %}{% assign lista = site.data.actividades | sort: "fecha" | reverse %}
+{% assign lista = site.data.actividades | sort: "fecha" | reverse %}
 <div class="hoja">
   <section class="tramo" id="a-proximas">
     <h2>Próximas</h2>
     <ul class="eventos" id="proximas"></ul>
     <p class="vacio" id="sinProximas">No hay actividades programadas por ahora. Si organizas un evento, <a href="/contacto/">escríbeme</a>.</p>
   </section>
-  <section class="tramo" id="a-realizadas">
+{% assign destacadas = lista | where: "destacado", true %}{% if destacadas.size > 0 %}  <section class="tramo" id="a-destacados">
+    <h2>Eventos destacados</h2>
+    <ul class="eventos" id="destacados">
+{% for a in destacadas %}{% include evento.html a=a %}{% endfor %}    </ul>
+  </section>
+{% endif %}  <section class="tramo" id="a-realizadas">
     <h2>Realizadas</h2>
     <ul class="eventos" id="realizadas">
-{% for a in lista %}{% assign fin = a.fecha_fin | default: a.fecha %}{% assign f = a.fecha | split: "-" %}{% assign g = fin | split: "-" %}{% assign m1 = f[1] | plus: 0 | minus: 1 %}{% assign m2 = g[1] | plus: 0 | minus: 1 %}      <li class="evento" id="evento-{{ a.fecha }}" data-fin="{{ fin }}" data-ini="{{ a.fecha }}">
-        <div class="evento-fecha"><b>{{ f[2] | plus: 0 }}</b><span>{{ mc[m1] }} {{ f[0] }}</span></div>
-        <div>
-          <h3>{{ a.titulo }}</h3>
-          <p class="evento-lugar">{% if a.lugar %}{{ a.lugar }}. {% endif %}{% if fin != a.fecha %}Del {{ f[2] | plus: 0 }}{% if f[1] != g[1] or f[0] != g[0] %} de {{ site.data.meses[m1] }}{% endif %}{% if f[0] != g[0] %} de {{ f[0] }}{% endif %} al {{ g[2] | plus: 0 }} de {{ site.data.meses[m2] }} de {{ g[0] }}{% else %}{{ f[2] | plus: 0 }} de {{ site.data.meses[m1] }} de {{ f[0] }}{% endif %}</p>
-          {% if a.imagen and a.imagen != "" %}<img class="evento-img" src="{{ a.imagen }}" alt="" loading="lazy">{% endif %}
-          {% if a.descripcion and a.descripcion != "" %}<p>{{ a.descripcion }}</p>{% endif %}
-          {% if a.fotos.size > 0 %}<div class="miniaturas" data-visor>{% for x in a.fotos %}{% assign src = x.archivo | default: x %}<button type="button" data-foto="{{ src }}" data-titulo="{{ a.titulo | escape }}" data-detalle="{{ x.descripcion | default: a.lugar | escape }}"><img src="{{ src }}" alt="Foto {{ forloop.index }} de {{ a.titulo | escape }}" loading="lazy"></button>{% endfor %}</div>{% endif %}
-          <ul class="enlaces">{% if a.linkedin and a.linkedin != "" %}<li><a href="{{ a.linkedin | escape }}" target="_blank" rel="noopener">LinkedIn</a></li>{% endif %}{% if a.instagram and a.instagram != "" %}<li><a href="{{ a.instagram | escape }}" target="_blank" rel="noopener">Instagram</a></li>{% endif %}{% if a.enlace and a.enlace != "" %}<li><a href="{{ a.enlace | escape }}" target="_blank" rel="noopener">Más información</a></li>{% endif %}</ul>
-        </div>
-      </li>
-{% endfor %}    </ul>
+{% for a in lista %}{% unless a.destacado %}{% include evento.html a=a %}{% endunless %}{% endfor %}    </ul>
   </section>
   <p class="seguir">Sígueme también en <a href="https://www.linkedin.com/in/tadeopalacios/" target="_blank" rel="noopener">LinkedIn</a> y <a href="https://linktr.ee/tadeopalacios" target="_blank" rel="noopener">Linktree</a>.</p>
 </div>
