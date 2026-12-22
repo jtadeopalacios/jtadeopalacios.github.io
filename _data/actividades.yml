@@ -16,6 +16,7 @@
 #                    - "/galeria/aladaa-2026-1.jpg"
 #                    - "/galeria/aladaa-2026-2.jpg"
 #                Las fotos aparecen en la tarjeta del evento y también, solas, en la Galería.
+#   destacado:   true para mostrarla en «Eventos destacados» (entre Próximas y Realizadas) en lugar de en Realizadas (opcional)
 # Las actividades con fecha futura aparecen en "Próximas" y las pasadas en "Realizadas".
 
 - fecha: "2026-11-18"
@@ -67,6 +68,20 @@
   enlace: ""
   fotos:
     - "/galeria/remanentes-literarios-2026.jpg"
+
+- fecha: "2026-04-27"
+  titulo: "Presentación de la «Antología del cuento peruano» en la 50.ª Feria Internacional del Libro de Buenos Aires"
+  lugar: "Pabellón Perú, 50.ª Feria Internacional del Libro de Buenos Aires. Argentina"
+  descripcion: "Presentación de la <em>Antología del cuento peruano</em> (SB, 2026), que reúne 26 relatos de autores peruanos nacidos entre 1949 y 1994, junto a Teresa Ruiz Rosas y Ricardo Sumalavia. La mesa contó con el apoyo del Ministerio de Cultura del Perú, el Ministerio de Relaciones Exteriores y SB Editorial."
+  destacado: true
+  linkedin: ""
+  instagram: "https://www.instagram.com/p/DhPGDohkcwO/"
+  enlace: "/obra/antologia-del-cuento-peruano/"
+  fotos:
+    - "/galeria/fil-2026-presentacion-sala.jpg"
+    - "/galeria/fil-2026-presentacion-1.jpg"
+    - "/galeria/fil-2026-presentacion-2.jpg"
+    - "/galeria/fil-2026-presentacion-3.jpg"
 
 - fecha: "2026-04-19"
   fecha_fin: "2026-04-28"
