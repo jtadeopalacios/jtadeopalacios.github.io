@@ -657,3 +657,7 @@ html:not(.js) .blog-filtros { display: none; }
 
 
 .obra-video .video { width: 100%; align-self: flex-end; }
+
+/* Eventos destacados */
+.evento.destacado { padding: 30px clamp(18px, 3vw, 36px); background: var(--papel-2); border-top: 0; border-left: 4px solid var(--vino); margin-top: 18px; }
+.evento.destacado h3 { font-size: 24px; }
